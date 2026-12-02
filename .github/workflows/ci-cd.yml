@@ -144,10 +144,10 @@ jobs:
         done
         # Every local asset that dist/index.html references must exist in dist/.
         missing=0
-        for ref in $(grep -oE '(src|href)="/[^"]+"' dist/index.html | sed -E 's/^(src|href)="//; s/"$//; s/[?#].*$//' | sort -u); do
+        while read -r ref; do
           [ "$ref" = "/" ] && continue
           if [ ! -e "dist$ref" ]; then echo "::error::dist/index.html references $ref, which is not in dist/"; missing=1; fi
-        done
+        done < <(grep -oE '(src|href)="/[^"]+"' dist/index.html | sed -E 's/^(src|href)="//; s/"$//; s/[?#].*$//' | sort -u)
         exit $missing
 
   deploy-staging:
