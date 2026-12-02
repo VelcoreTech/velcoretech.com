@@ -79,7 +79,7 @@ const plans: Plan[] = [
       { name: "Microsoft 365 baseline security", included: true, icon: Server },
       { name: "Patch governance (OS + key applications)", included: true, icon: Clock },
       { name: "Standard endpoint protection (EDR)", included: true, icon: ShieldCheck },
-      { name: "24/7 operational monitoring (uptime/health)", included: true, icon: Activity },
+      { name: "Operational monitoring (uptime/health)", included: true, icon: Activity },
       { name: "Monthly operational reporting", included: true, icon: Briefcase },
 
       { name: "Identity & access governance (MFA/CA/admin roles)", included: false, icon: Users },

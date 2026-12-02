@@ -335,7 +335,7 @@ export default function Edge() {
           <SectionHeader
             badge="Related"
             title="Adjacent pillars commonly paired with Edge"
-            description="Most clients implement Edge alongside Cloud + Governance + Cybersecurity."
+            description="Edge works best alongside Cloud, Governance and Cybersecurity."
           />
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-14">

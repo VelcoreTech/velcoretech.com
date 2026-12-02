@@ -165,7 +165,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
         details: {
           whatWeDo: [
             "Enterprise-grade EDR deployment and configuration",
-            "24/7 monitoring for suspicious process behavior and fileless attacks",
+            "Monitoring for suspicious process behavior and fileless attacks",
             "Automated threat containment and isolation capabilities",
             "Forensic investigation and root cause analysis",
             "Threat hunting for endpoint-based indicators of compromise",
