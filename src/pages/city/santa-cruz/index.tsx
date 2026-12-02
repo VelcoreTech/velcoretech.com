@@ -67,7 +67,7 @@ export default function SantaCruz() {
   return (
     <Layout>
       <Helmet>
-        <title>Managed IT & Cybersecurity in Santa Cruz, CA</title>
+        <title>Managed IT & Cybersecurity in Santa Cruz, CA | Velcore Tech</title>
         <meta
           name="description"
           content="Velcore Tech provides security-first managed IT and cybersecurity in Santa Cruz, CA—Microsoft 365 governance, endpoint hardening, SOC 2 readiness, network reliability, recovery, and Cloudflare edge protection."

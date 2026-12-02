@@ -43,7 +43,7 @@ function Breadcrumbs({ items }: { items: { name: string; to?: string }[] }) {
 }
 
 export default function SantaCruzCybersecurity() {
-  const canonical = "https://velcoretech.com/city/santa-cruz/cybersecurity";
+  const canonical = "https://velcoretech.com/city/monterey-bay/cybersecurity";
 
   const jsonLdService = {
     "@context": "https://schema.org",
@@ -68,7 +68,7 @@ export default function SantaCruzCybersecurity() {
   return (
     <Layout>
       <Helmet>
-        <title>Cybersecurity Services Santa Cruz | Velcore Tech</title>
+        <title>Cybersecurity Services Monterey Bay | Velcore Tech</title>
         <meta
           name="description"
           content="Cybersecurity services in Santa Cruz. Velcore Tech strengthens identity controls, reduces attack paths, improves monitoring strategy, and builds incident readiness for real-world threats."
@@ -260,7 +260,7 @@ export default function SantaCruzCybersecurity() {
         </Link>
 
         <Link
-          to="/city/santa-cruz/Managed-IT"
+          to="/city/santa-cruz/managed-it"
           className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors"
         >
           <div className="font-semibold">Managed IT</div>
@@ -300,7 +300,7 @@ export default function SantaCruzCybersecurity() {
         </Button>
 
         <Button variant="outline" asChild>
-          <Link to="/city/santa-cruz/Managed-IT">Santa Cruz Managed IT</Link>
+          <Link to="/city/santa-cruz/managed-it">Santa Cruz Managed IT</Link>
         </Button>
 
         <Button variant="outline" asChild>

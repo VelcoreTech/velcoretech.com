@@ -116,7 +116,7 @@ export default function Networking() {
   return (
     <Layout>
       <Helmet>
-        <title>Networking | Segmentation, Firewall, VPN</title>
+        <title>Networking | Segmentation, Firewall, VPN | Velcore Tech</title>
         <meta
           name="description"
           content="Network and firewall engineering: VLAN segmentation, firewall policy hygiene, secure remote access, documentation, and operational change discipline."

@@ -34,7 +34,7 @@ function Breadcrumbs({ items }: { items: { name: string; to?: string }[] }) {
 }
 
 export default function SantaCruzEdgeSecurity() {
-  const canonical = "https://velcoretech.com/city/santa-cruz/edge-security";
+  const canonical = "https://velcoretech.com/city/monterey-bay/edge-security";
 
   const jsonLdService = {
     "@context": "https://schema.org",
@@ -191,7 +191,7 @@ export default function SantaCruzEdgeSecurity() {
               Start with an IT &amp; Security Assessment. We’ll identify the highest-impact improvements for stability and exposure reduction.
             </p>
             <Button variant="gradient" size="xl" asChild>
-              <Link to="/it-assessment">
+              <Link to="/assessment">
                 Start the Assessment <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </Button>
@@ -224,7 +224,7 @@ export default function SantaCruzEdgeSecurity() {
                 <div className="text-sm text-muted-foreground">M365 transitions with governance and cutover.</div>
               </Link>
 
-              <Link to="/city/santa-cruz/Managed-IT" className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors">
+              <Link to="/city/santa-cruz/managed-it" className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors">
                 <div className="font-semibold">Santa Cruz Managed IT</div>
                 <div className="text-sm text-muted-foreground">Local scope and delivery model.</div>
               </Link>

@@ -264,7 +264,7 @@ export default function SantaCruzCybersecurity() {
               </Link>
 
               <Link
-                to={`/city/santa-cruz/Managed-IT${getTrackingParams('santa-cruz-cybersecurity', 'related', 'managed_it')}`}
+                to={`/city/santa-cruz/managed-it${getTrackingParams('santa-cruz-cybersecurity', 'related', 'managed_it')}`}
                 className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors"
               >
                 <div className="font-semibold">Managed IT</div>
@@ -309,7 +309,7 @@ export default function SantaCruzCybersecurity() {
               </Button>
 
               <Button variant="outline-glow" asChild>
-                <Link to={`/city/santa-cruz/Managed-IT${getTrackingParams('santa-cruz-cybersecurity', 'explore', 'managed_it')}`}>
+                <Link to={`/city/santa-cruz/managed-it${getTrackingParams('santa-cruz-cybersecurity', 'explore', 'managed_it')}`}>
                   Santa Cruz Managed IT
                 </Link>
               </Button>

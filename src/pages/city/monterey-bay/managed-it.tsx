@@ -62,7 +62,7 @@ function Breadcrumbs({ items }: { items: { name: string; to?: string }[] }) {
 }
 
 export default function MontereyBayManagedIT() {
-  const canonical = "https://velcoretech.com/city/monterey-bay/Managed-IT";
+  const canonical = "https://velcoretech.com/city/monterey-bay/managed-it";
 
   const areas = [
     "Santa Cruz",

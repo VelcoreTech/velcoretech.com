@@ -114,7 +114,7 @@ export default function Endpoint() {
   return (
     <Layout>
       <Helmet>
-        <title>Endpoint Security | EDR, Hardening, Patch Discipline</title>
+        <title>Endpoint Security | EDR, Hardening, Patch Discipline | Velcore Tech</title>
         <meta
           name="description"
           content="Endpoint security built on enforceable baselines, EDR/XDR tuning, patch governance, and practical response workflows—with measurable reporting."

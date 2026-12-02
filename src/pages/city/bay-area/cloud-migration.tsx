@@ -302,7 +302,7 @@ export default function BayAreaCloudMigration() {
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               <Link
-                to="/city/bay-area/Managed-IT"
+                to="/city/bay-area/managed-it"
                 className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors"
               >
                 <div className="font-semibold">Bay Area Managed IT</div>

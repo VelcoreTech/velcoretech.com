@@ -239,7 +239,7 @@ export default function SantaCruzEdgeSecurity() {
               </Link>
 
               <Link 
-                to={`/city/santa-cruz/Managed-IT${getTrackingParams('santa-cruz-edge-security', 'related', 'santa_cruz_managed_it')}`} 
+                to={`/city/santa-cruz/managed-it${getTrackingParams('santa-cruz-edge-security', 'related', 'santa_cruz_managed_it')}`} 
                 className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors"
               >
                 <div className="font-semibold">Santa Cruz Managed IT</div>

@@ -46,7 +46,7 @@ function Breadcrumbs() {
 
 
 export default function SantaCruzCloudMigration() {
-  const canonical = "https://velcoretech.com/city/santa-cruz/cloud-migration";
+  const canonical = "https://velcoretech.com/city/monterey-bay/cloud-migration";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -88,7 +88,7 @@ export default function SantaCruzCloudMigration() {
   return (
     <Layout>
       <Helmet>
-        <title>Cloud Migration Services Santa Cruz | Velcore Tech</title>
+        <title>Cloud Migration Services Monterey Bay | Velcore Tech</title>
         <meta
           name="description"
           content="Cloud migration services across the Santa Cruz. Velcore Tech delivers security-first Microsoft 365 migrations, identity hardening, data governance, and cutover planning for reliable outcomes."
@@ -305,7 +305,7 @@ export default function SantaCruzCloudMigration() {
                 <div className="text-sm text-muted-foreground">Global service overview and operating model.</div>
               </Link>
 
-              <Link to="/city/santa-cruz/Managed-IT" className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors">
+              <Link to="/city/santa-cruz/managed-it" className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors">
                 <div className="font-semibold">Santa Cruz Managed IT</div>
                 <div className="text-sm text-muted-foreground">Local scope and delivery.</div>
               </Link>

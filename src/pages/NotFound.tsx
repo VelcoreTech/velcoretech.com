@@ -15,7 +15,7 @@ const NotFound = () => {
   return (
     <>
       <Helmet>
-        <title> 404 </title>
+        <title>404 | Velcore Tech</title>
         <meta name="robots" content="noindex, nofollow" />
       </Helmet>
 

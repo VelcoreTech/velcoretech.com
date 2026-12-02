@@ -116,7 +116,7 @@ export default function AuditReady() {
   return (
     <Layout>
       <Helmet>
-        <title>Audit-Ready Discipline | Controls & Evidence</title>
+        <title>Audit-Ready Discipline | Controls & Evidence | Velcore Tech</title>
         <meta
           name="description"
           content="Audit-ready discipline with practical controls, usable policies, evidence structure, and remediation tracking—built to reduce busywork and hold up under review."

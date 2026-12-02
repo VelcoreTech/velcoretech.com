@@ -41,7 +41,7 @@ const localServices = [
     title: "Managed IT",
     description:
       "Operations, patching, support, and standards for predictable day-to-day IT.",
-    to: "/city/bay-area/Managed-IT",
+    to: "/city/bay-area/managed-it",
     icon: Shield,
   },
   {

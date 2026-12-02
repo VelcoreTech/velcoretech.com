@@ -199,7 +199,7 @@ export default function BayAreaCybersecurity() {
                 <div className="font-semibold">Backup &amp; Recovery</div>
                 <div className="text-sm text-muted-foreground">Restore readiness and ransomware recovery posture.</div>
               </Link>
-              <Link to="/city/bay-area/Managed-IT" className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors">
+              <Link to="/city/bay-area/managed-it" className="rounded-2xl border border-border bg-background/60 p-4 hover:bg-background transition-colors">
                 <div className="font-semibold">Bay Area Managed IT</div>
                 <div className="text-sm text-muted-foreground">Operations standards + accountable delivery model.</div>
               </Link>

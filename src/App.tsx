@@ -177,7 +177,7 @@ function ScrollToTop() {
 function AppShell() {
   return (
     <>
-      <Helmet titleTemplate="%s | Velcore Tech" defaultTitle="Velcore Tech">
+      <Helmet titleTemplate="%s" defaultTitle="Velcore Tech">
         <meta
           name="description"
           content="Security-first IT operations, identity governance, cloud management, network architecture, backup & recovery, and edge security for growing organizations. Serving CA & nationwide."

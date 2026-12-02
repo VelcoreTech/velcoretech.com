@@ -46,7 +46,7 @@ export default function BayAreaManagedIT() {
     "Walnut Creek",
   ];
 
-  const canonical = "https://velcoretech.com/city/bay-area/Managed-IT";
+  const canonical = "https://velcoretech.com/city/bay-area/managed-it";
 
   const jsonLd = [
     {

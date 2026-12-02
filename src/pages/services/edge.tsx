@@ -126,7 +126,7 @@ export default function Edge() {
   return (
     <Layout>
       <Helmet>
-        <title>Edge Security | DNS, WAF, DDoS</title>
+        <title>Edge Security | DNS, WAF, DDoS | Velcore Tech</title>
         <meta
           name="description"
           content="Edge security for public systems: DNS governance, WAF and bot controls, DDoS posture, and origin protection—with disciplined change control and reporting."

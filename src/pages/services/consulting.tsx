@@ -208,12 +208,12 @@ export default function ManagementConsulting() {
   return (
     <Layout>
       <Helmet>
-        <title>Management Consulting | IT Strategy & Advisory</title>
+        <title>Management Consulting | IT Strategy & Advisory | Velcore Tech</title>
         <meta
           name="description"
           content="Strategic IT consulting and advisory services including technology roadmapping, vendor advisory, M&A support, and interim leadership. Align technology with business goals."
         />
-        <link rel="canonical" href="https://velcoretech.com/services/management-consulting" />
+        <link rel="canonical" href="https://velcoretech.com/services/consulting" />
 
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content="Velcore Tech" />
@@ -222,7 +222,7 @@ export default function ManagementConsulting() {
           property="og:description"
           content="Strategic IT consulting: roadmapping, vendor advisory, M&A support, and interim leadership to align technology with business objectives."
         />
-        <meta property="og:url" content="https://velcoretech.com/services/management-consulting" />
+        <meta property="og:url" content="https://velcoretech.com/services/consulting" />
         <meta property="og:image" content={OG_IMAGE} />
 
         <meta name="twitter:card" content="summary_large_image" />
