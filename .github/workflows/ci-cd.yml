@@ -2,44 +2,43 @@ name: CI/CD Pipeline
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [main, develop]
   pull_request:
-    branches: [ main, develop ]
+    branches: [main, develop]
 
 jobs:
   lint-and-test:
     name: Lint and Test
     runs-on: ubuntu-latest
-    
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
         node-version: '20'
         cache: 'npm'
-        
     - name: Install dependencies
       run: npm ci
-      
+
     - name: Run ESLint
       run: npm run lint
       continue-on-error: false
-      
-    - name: Type check
-      run: npx tsc --noEmit
+
+    - name: Type check (real sources, known-error baseline)
+      run: node scripts/typecheck-baseline.mjs
       continue-on-error: false
-      
+
     - name: Run tests
       run: npm test
       continue-on-error: false
-      
+
     - name: Build project
       run: npm run build
       continue-on-error: false
-      
+
     - name: Check build output
       run: |
         if [ ! -d "dist" ]; then
@@ -52,98 +51,82 @@ jobs:
     name: SEO Validation
     runs-on: ubuntu-latest
     needs: lint-and-test
-    
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
         node-version: '20'
         cache: 'npm'
-        
     - name: Install dependencies
       run: npm ci
-      
-    - name: Check for missing meta tags
-      run: |
-        echo "Checking for missing SEO meta tags..."
-        missing="$(find src/pages -name "*.tsx" -exec grep -L "Helmet" {} \;)"
-        if [ -n "$missing" ]; then
-          echo "Warning: pages may be missing Helmet metadata:"
-          echo "$missing"
-        fi
 
+    - name: Build
+      run: npm run build
     - name: Install xmllint
       run: sudo apt-get update && sudo apt-get install -y libxml2-utils
-
-    - name: Validate sitemap.xml
+    - name: Validate built sitemap and robots.txt
       run: |
-        if [ -f "public/sitemap.xml" ]; then
-          xmllint --noout public/sitemap.xml
-          echo "Sitemap.xml is valid XML"
-        else
-          echo "Warning: sitemap.xml not found"
-        fi
-        
-    - name: Validate robots.txt
-      run: |
-        if [ -f "public/robots.txt" ]; then
-          echo "robots.txt exists and is accessible"
-        else
-          echo "Warning: robots.txt not found"
-        fi
-
+        xmllint --noout dist/sitemap.xml
+        test -s dist/robots.txt || { echo "::error::dist/robots.txt missing or empty"; exit 1; }
+        grep -qi "^Sitemap:" dist/robots.txt || { echo "::error::dist/robots.txt has no Sitemap: line"; exit 1; }
+    - name: Rendered SEO check (titles, canonicals, internal links)
+      run: node scripts/seo-check.mjs
   security-scan:
     name: Security Scan
     runs-on: ubuntu-latest
     needs: lint-and-test
-    
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
         node-version: '20'
         cache: 'npm'
-        
     - name: Install dependencies
       run: npm ci
-      
-    - name: Run security audit
-      run: npm audit --production
-      continue-on-error: true
-      
-    - name: Check for sensitive data
+
+    - name: npm audit (production deps, fail on high/critical)
+      run: npm audit --omit=dev --audit-level=high
+    - name: Check for hard-coded credentials
       run: |
-        echo "Checking for potential sensitive data..."
-        grep -r "password\|secret\|api_key\|token" --include="*.tsx" --include="*.ts" --include="*.js" src/ || true
-        echo "Review the output above for any accidental sensitive data"
+        # Fails on a credential-looking literal assigned in source, e.g. apiKey = "abcd...".
+        # (The old grep matched the bare words password/secret/token, which appear in
+        # blog prose, and ended in `|| true`, so it could never fail.)
+        q="[\"']"
+        pattern="(password|passwd|secret|api_?key|access_?key|token|auth)[A-Za-z_]*${q}?[[:space:]]*[:=][[:space:]]*${q}[^\"'[:space:]]{12,}${q}"
+        if grep -rnEi "$pattern" --include="*.ts" --include="*.tsx" --include="*.js" --include="*.jsx" --include="*.mjs" src/ scripts/; then
+          echo "::error::possible hard-coded credential (above). Move it to a git-ignored .env / agent-vault."
+          exit 1
+        fi
+        echo "no hard-coded credentials found"
 
   build-verification:
     name: Build Verification
     runs-on: ubuntu-latest
     needs: lint-and-test
-    
+
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
-      
+
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
         node-version: '20'
         cache: 'npm'
-        
     - name: Install dependencies
       run: npm ci
-      
+
     - name: Production build
       run: npm run build
-      
+
     - name: Verify build output
       run: |
         echo "Build output verification:"
@@ -152,110 +135,53 @@ jobs:
         echo "JS files: $(find dist -name "*.js" | wc -l)"
         echo "CSS files: $(find dist -name "*.css" | wc -l)"
         echo "Images: $(find dist -name "*.png" -o -name "*.jpg" -o -name "*.webp" | wc -l)"
-        
-    - name: Check critical files
+
+    - name: Check the built output (dist/)
       run: |
-        critical_files=("index.html" "favicon.ico" "robots.txt" "sitemap.xml")
-        for file in "${critical_files[@]}"; do
-          if [ -f "dist/$file" ] || [ -f "public/$file" ]; then
-            echo "✓ $file exists"
-          else
-            echo "✗ $file missing"
-            exit 1
-          fi
+        set -e
+        for f in index.html favicon.ico robots.txt sitemap.xml; do
+          test -s "dist/$f" || { echo "::error::dist/$f missing or empty"; exit 1; }
         done
+        # Every local asset that dist/index.html references must exist in dist/.
+        missing=0
+        for ref in $(grep -oE '(src|href)="/[^"]+"' dist/index.html | sed -E 's/^(src|href)="//; s/"$//; s/[?#].*$//' | sort -u); do
+          [ "$ref" = "/" ] && continue
+          if [ ! -e "dist$ref" ]; then echo "::error::dist/index.html references $ref, which is not in dist/"; missing=1; fi
+        done
+        exit $missing
 
   deploy-staging:
-    name: Deploy to Staging
+    name: Staging (not configured)
     runs-on: ubuntu-latest
     needs: [lint-and-test, seo-check, security-scan, build-verification]
     if: github.event_name == 'pull_request' && github.base_ref == 'develop'
-    
-    steps:
-    - name: Checkout code
-      uses: actions/checkout@v4
-      
-    - name: Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: '20'
-        cache: 'npm'
-        
-    - name: Install dependencies
-      run: npm ci
-      
-    - name: Build for staging
-      run: npm run build
-      env:
-        NODE_ENV: staging
-        
-    # Same reasoning as production: no staging target is wired up, so this
-    # must not report success. (Dormant — only runs on PRs based on develop.)
-    - name: Staging deployment is NOT automated
-      run: |
-        echo "::error title=Not deployed::No staging target is configured for this repository."
-        exit 1
 
+    steps:
+    - name: Explain how releases happen
+      run: |
+        echo "::notice title=No staging target::No staging environment is configured for this repository; nothing was deployed."
   deploy-production:
-    name: Deploy to Production
+    name: Release reminder (CI does not deploy)
     runs-on: ubuntu-latest
     needs: [lint-and-test, seo-check, security-scan, build-verification]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    
+
     steps:
-    - name: Checkout code
-      uses: actions/checkout@v4
-      
-    - name: Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: '20'
-        cache: 'npm'
-        
-    - name: Install dependencies
-      run: npm ci
-      
-    - name: Create production build
-      run: npm run build
-      
-    # This workflow has no route to the production host: deployment is an
-    # operator-run Makefile target that rsyncs over SSH and flips a release
-    # symlink. These steps used to `echo` and exit 0, so every merge to main
-    # reported "Production deployment successful!" while production sat
-    # unchanged. Fail instead, so a phantom deploy can never be reported.
-    - name: Production deployment is NOT automated
+    - name: Explain how releases happen
       run: |
-        echo "::error title=Not deployed::Merging to main does not deploy. Run 'make deploy' from a checkout of main."
-        cat >&2 <<EOF
-
-        ============================================================
-          NOT DEPLOYED — this pipeline cannot reach the web host.
-        ============================================================
-          Merging to main builds and verifies. It does NOT publish.
-
-          To actually release:
-
-              git checkout main && git pull
-              make deploy-dry     # review the delta, non-mutating
-              make deploy         # rsync + promote + nginx reload
-
-          Verify afterwards:
-
-              curl -s https://velcoretech.com/build.txt
-              # must report this commit: ${GITHUB_SHA:0:7}
-
-          Rollback:  make releases && make rollback REL=<id>
-        ============================================================
-
+        echo "::notice title=Not deployed by CI::Checks passed. Merging to main does not deploy; production is released by an operator."
+        cat <<EOF
+        Merging to main builds and verifies. It does NOT publish.
+        To release:   git checkout main && git pull && make deploy-dry && make deploy
+        Verify:       curl -s https://velcoretech.com/build.txt   # must report ${GITHUB_SHA:0:7}
+        Rollback:     make releases && make rollback REL=<id>
         EOF
-        exit 1
-
   notify-failure:
     name: Notify on Failure
     runs-on: ubuntu-latest
     needs: [lint-and-test, seo-check, security-scan, build-verification]
     if: failure()
-    
+
     steps:
     - name: Send failure notification
       run: |

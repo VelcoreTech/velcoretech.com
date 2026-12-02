@@ -28,13 +28,17 @@ const ALLOWED = [
 
 const TEXT_EXT = /\.(?:[cm]?[jt]sx?|css|html?|xml|txt|json|svg|md|webmanifest)$/i;
 
+/** True if the line carries a marker once the known false positives are removed. */
+export function hasMarker(line) {
+  let rest = line;
+  for (const a of ALLOWED) rest = rest.replace(a, "");
+  return MARKERS.some((re) => re.test(rest));
+}
+
 function scan(file, root, hits) {
   if (!TEXT_EXT.test(file) || !fs.existsSync(file)) return;
   fs.readFileSync(file, "utf8").split("\n").forEach((line, i) => {
-    let rest = line;
-    for (const a of ALLOWED) rest = rest.replace(a, "");
-    const m = MARKERS.find((re) => re.test(rest));
-    if (m) hits.push(`${path.relative(root, file)}:${i + 1}: ${line.trim().slice(0, 160)}`);
+    if (hasMarker(line)) hits.push(`${path.relative(root, file)}:${i + 1}: ${line.trim().slice(0, 160)}`);
   });
 }
 
