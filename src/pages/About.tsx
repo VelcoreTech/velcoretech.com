@@ -81,7 +81,7 @@ const capabilities = [
     category: "Cybersecurity",
     icon: ShieldCheck,
     items: [
-      "24/7 security monitoring with vetted managed-detection partners",
+      "Security monitoring and alerting",
       "Identity governance: MFA, Conditional Access, least privilege",
       "Endpoint detection and response (EDR) with threat containment",
       "Vulnerability management with vetted penetration-testing partners",
@@ -113,17 +113,6 @@ const team = [
       stackoverflow: "https://stackoverflow.com/users/amrsorour",
       twitter: "https://twitter.com/amrx",
       website: "https://asorour.com",
-    },
-  },
-  {
-    name: "Su Hamdy",
-    role: "Client Success Lead",
-    image: null,
-    bio: "Bridges technical delivery and leadership communication — ensuring clarity, accountability, and consistent client outcomes.",
-    social: {
-      linkedin: "https://linkedin.com/in/SuHamdy",
-      twitter: "https://twitter.com/SuHamdy22",
-      website: null,
     },
   },
 ];
@@ -240,7 +229,7 @@ export default function About() {
                   "Clear reporting and single-point accountability",
                   "Compliance-ready controls and evidence framework",
                   "Proactive patch management and vulnerability remediation",
-                  "24/7 infrastructure monitoring with automated alerting",
+                  "Infrastructure monitoring with automated alerting",
                   "Vendor management and third-party risk oversight",
                 ].map((item) => (
                   <div key={item} className="flex items-start gap-3">

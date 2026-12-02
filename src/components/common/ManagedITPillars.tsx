@@ -124,7 +124,7 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
         compliance: ["HIPAA Security Rule", "NIST 800-53", "ISO 27001"],
         details: {
           whatWeDo: [
-            "24/7 network monitoring with automated alerting and escalation",
+            "Network monitoring with automated alerting",
             "Firewall and switch configuration management with security hardening per NIST guidelines",
             "WiFi performance optimization and coverage analysis",
             "Bandwidth utilization monitoring and capacity planning",
