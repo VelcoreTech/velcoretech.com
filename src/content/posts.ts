@@ -53,17 +53,6 @@ export const posts: PostMeta[] = [
     body: lazy(() => import("@/pages/resources/posts/ai-assistants-for-smb")),
   },
   {
-    slug: "m365-conditional-access-smb",
-    title: "Microsoft 365 Conditional Access: A Practical Baseline for Growing Teams",
-    summary:
-      "The minimum-viable Conditional Access policy set we deploy on day one — what it blocks, why each rule exists, and how to roll it out without breaking your team.",
-    date: "2026-05-07",
-    readTime: "8 min read",
-    author: "Velcore Tech",
-    tags: ["Microsoft 365", "Identity", "Security Baseline"],
-    body: lazy(() => import("@/pages/resources/posts/m365-conditional-access-smb")),
-  },
-  {
     slug: "rag-vs-finetuning",
     title: "RAG vs. Fine-Tuning: How to Pick the Right AI Approach for Your Data",
     summary:

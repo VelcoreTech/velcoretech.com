@@ -27,7 +27,6 @@ import { getTrackingParams } from "@/components/common/Tracking";
 
 // Team Images
 import amrx from "@/assets/team/asorour.jpg";
-import SuImage from "@/assets/team/SuHamdy.jpg";
 
 // Color styling constants from Cybersecurity page
 const CARD_BASE = "rounded-3xl bg-card p-7 flex flex-col h-full";
@@ -119,7 +118,7 @@ const team = [
   {
     name: "Su Hamdy",
     role: "Client Success Lead",
-    image: SuImage,
+    image: null,
     bio: "Bridges technical delivery and leadership communication — ensuring clarity, accountability, and consistent client outcomes.",
     social: {
       linkedin: "https://linkedin.com/in/SuHamdy",
@@ -368,7 +367,7 @@ export default function About() {
                     >
                       <div>
                         <div className="w-24 h-24 rounded-full mx-auto mb-4 overflow-hidden border-2 border-primary/20">
-                          {!imageErrors[member.name] ? (
+                          {member.image && !imageErrors[member.name] ? (
                             <img 
                               src={member.image} 
                               alt={member.name}

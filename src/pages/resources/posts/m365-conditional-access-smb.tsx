@@ -1,4 +1,8 @@
 /* ----------------------------------------------------------------------------
+ * UNPUBLISHED 2026-12-02: removed from src/content/posts.ts (and the sitemap)
+ * pending a rewrite. The first-person claim in "Why a baseline at all" is
+ * unverified. Re-add the posts.ts entry only after the rewrite.
+ *
  * SAMPLE POST — replace or expand before treating as final.
  *
  * The body component here is rendered inside an <article className="prose ...">
