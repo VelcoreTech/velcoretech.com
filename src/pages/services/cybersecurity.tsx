@@ -149,11 +149,6 @@ export default function Cybersecurity() {
         icon: Briefcase,
       },
       {
-        title: "Security Operations Dashboard",
-        desc: "Monthly metrics: detections, response times, patch compliance, incident trends.",
-        icon: PieChart,
-      },
-      {
         title: "Audit-Ready Evidence",
         desc: "Controls mapped to evidence: policies, runbooks, change logs, and verification points.",
         icon: Scale,
@@ -221,7 +216,7 @@ export default function Cybersecurity() {
         <title>Cybersecurity | Velcore Tech</title>
         <meta
           name="description"
-          content="Enterprise-grade cybersecurity services: vulnerability assessment, penetration testing, SOC operations, EDR, M365 assessments, and security awareness training."
+          content="Enterprise-grade cybersecurity services: vulnerability assessment, penetration testing, EDR, M365 assessments, and security awareness training."
         />
         <link rel="canonical" href={CANONICAL} />
         <meta property="og:title" content="Cybersecurity | Velcore Tech" />
@@ -307,7 +302,6 @@ export default function Cybersecurity() {
       <div id="email-security" className="scroll-mt-24" aria-hidden="true" />
       <div id="incident-readiness" className="scroll-mt-24" aria-hidden="true" />
       <div id="penetration-testing" className="scroll-mt-24" aria-hidden="true" />
-      <div id="security-operations" className="scroll-mt-24" aria-hidden="true" />
 
       {/* PILLARS - Using the new CybersecurityPillars component */}
       <CybersecurityPillars showHeader={true} />
@@ -329,7 +323,7 @@ export default function Cybersecurity() {
             description="Clear, decision-grade visibility—designed for CEOs and boards who need confidence in security posture and risk management."
           />
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
+          <div className="grid md:grid-cols-3 gap-6 mt-14">
             {executiveDeliverables.map((d, i) => (
               <motion.div
                 key={d.title}

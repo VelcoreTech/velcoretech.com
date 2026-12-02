@@ -123,40 +123,6 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
       },
       {
         step: "03",
-        shortTitle: "SOC I Operation",
-        fullTitle: "Security Information and Event Management (SIEM)",
-        description: "Security monitoring and threat detection with prioritized alerting.",
-        icon: Radar,
-        compliance: ["HIPAA", "NIST 800-53", "ISO 27001", "SOC 2"],
-        details: {
-          whatWeDo: [
-            "Security event monitoring and alerting",
-            "Custom detection rules tailored to your environment and threat landscape",
-            "Threat hunting for advanced persistent threats and indicators of compromise",
-            "Incident triage, investigation, and containment support",
-            "Integration with EDR, cloud, and identity sources for comprehensive visibility",
-            "Continuous rule tuning to reduce false positives and improve signal-to-noise",
-          ],
-          outcomes: [
-            "Alerting from tuned detection rules, with containment support when an incident is confirmed",
-            "Reduced alert fatigue through signal optimization",
-            "Comprehensive audit trail for compliance and investigations",
-            "Peace of mind from professionally managed security monitoring",
-          ],
-          deliverables: [
-            "Monthly SOC operations report (alerts, incidents, response times)",
-            "Threat hunting findings and recommendations",
-            "Incident response summaries with lessons learned",
-            "Quarterly SIEM rule tuning and optimization review",
-          ],
-          ctaPrimaryTo: "/assessment",
-          ctaPrimaryLabel: "Assess Monitoring",
-          ctaSecondaryTo: "/contact",
-          ctaSecondaryLabel: "Get SOC Quote",
-        },
-      },
-      {
-        step: "04",
         shortTitle: "Endpoint Detection",
         fullTitle: "Advanced Endpoint Detection & Response",
         description: "EDR on managed endpoints that monitors process behavior, alerts on suspicious activity, and can isolate a device for investigation.",
@@ -167,21 +133,14 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Enterprise-grade EDR deployment and configuration",
             "Monitoring for suspicious process behavior and fileless attacks",
             "Automated threat containment and isolation capabilities",
-            "Forensic investigation and root cause analysis",
-            "Threat hunting for endpoint-based indicators of compromise",
-            "Integration with SIEM and SOAR for coordinated response",
           ],
           outcomes: [
             "Rapid detection and response to endpoint threats",
-            "Complete visibility into endpoint activity and attacks",
-            "Reduced dwell time with automated containment",
-            "Forensic-ready data for investigations and compliance",
+            "Visibility into endpoint activity",
           ],
           deliverables: [
-            "Monthly EDR operations report (threats detected, contained, investigated)",
+            "Monthly EDR operations report (threats detected and contained)",
             "Endpoint health and coverage dashboard",
-            "Forensic investigation reports for security incidents",
-            "Quarterly threat hunting findings and recommendations",
           ],
           ctaPrimaryTo: "/assessment",
           ctaPrimaryLabel: "Assess EDR",
@@ -190,7 +149,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
         },
       },
       {
-        step: "05",
+        step: "04",
         shortTitle: "MS-365 Assessments",
         fullTitle: "Comprehensive Microsoft 365 Security Assessment",
         description: "Deep-dive security evaluation of your Microsoft 365 tenant to identify misconfigurations and security gaps.",
@@ -224,7 +183,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
         },
       },
       {
-        step: "06",
+        step: "05",
         shortTitle: "Security Awareness",
         fullTitle: "Employee Security Awareness & Training Program",
         description: "Comprehensive security awareness training to transform your employees from security risk into your first line of defense.",
@@ -297,13 +256,13 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
               <span className="none">For Modern Threats</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-                End-to-end security delivered through six specialized pillars: vulnerability management, penetration testing, 
-  SOC operations, EDR, M365 assessments, and security awareness. Compliant with HIPAA, NIST, and ISO by design.
+                End-to-end security delivered through five specialized pillars: vulnerability management, penetration testing, 
+  EDR, M365 assessments, and security awareness. Compliant with HIPAA, NIST, and ISO by design.
             </p>
           </div>
         )}
 
-        {/* Cards Grid - 3x2 layout */}
+        {/* Cards Grid - rows of 3 */}
         <div className="grid md:grid-cols-3 gap-6 mt-12">
           {/* Map through all pillars */}
           {pillars.map((pillar, idx) => {
@@ -409,33 +368,11 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
                   )}
                 </AnimatePresence>
 
-                {/* Desktop expanded content for Row 1 (cards 0,1,2) */}
-                {idx === 2 && activeIdx !== null && activeIdx <= 2 && activeContent && (
+                {/* Desktop expanded content: after the last card of the active card's row */}
+                {(idx % 3 === 2 || idx === pillars.length - 1) && activeIdx !== null && Math.floor(activeIdx / 3) === Math.floor(idx / 3) && activeContent && (
                   <AnimatePresence initial={false}>
                     <motion.div
-                      key={`row1-expanded`}
-                      initial={{ opacity: 0, height: 0 }}
-                      animate={{ opacity: 1, height: "auto" }}
-                      exit={{ opacity: 0, height: 0 }}
-                      transition={{ duration: 0.25 }}
-                      className="hidden md:block col-span-3 overflow-hidden"
-                    >
-                      <div className="mt-2 mb-4">
-                        <DesktopExpandedContent
-                          pillar={pillars[activeIdx]}
-                          content={activeContent}
-                          onClose={close}
-                        />
-                      </div>
-                    </motion.div>
-                  </AnimatePresence>
-                )}
-
-                {/* Desktop expanded content for Row 2 (cards 3,4,5) */}
-                {idx === 5 && activeIdx !== null && activeIdx >= 3 && activeIdx <= 5 && activeContent && (
-                  <AnimatePresence initial={false}>
-                    <motion.div
-                      key={`row2-expanded`}
+                      key={`row${Math.floor(idx / 3)}-expanded`}
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: "auto" }}
                       exit={{ opacity: 0, height: 0 }}

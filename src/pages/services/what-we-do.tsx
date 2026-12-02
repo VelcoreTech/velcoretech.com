@@ -62,7 +62,6 @@ type ServiceId =
   | "backup-recovery"
   | "governance-compliance"
   | "edge-security"
-  | "security-monitoring"
   | "incident-readiness"
   | "penetration-testing"
   | "ai-development";
@@ -169,7 +168,6 @@ const SERVICE_PILLAR_ROUTE: Partial<Record<ServiceId, string>> = {
   "backup-recovery": "/services/cloud#backup-recovery",
   "governance-compliance": "/services/audit-ready#governance-compliance",
   "edge-security": "/services/edge#edge-security",
-  "security-monitoring": "/services/cybersecurity#security-operations",
   "incident-readiness": "/services/cybersecurity#incident-readiness",
   "penetration-testing": "/services/cybersecurity#penetration-testing",
   "ai-development": "/services/ai-development",
@@ -328,28 +326,6 @@ const services: Service[] = [
       "Govern edge controls to reduce misconfiguration risk",
       "Baseline first, tune based on telemetry and business exposure",
       "Document exceptions with rationale and ownership",
-    ],
-  },
-  {
-    id: "security-monitoring",
-    icon: Search,
-    title: "Security Monitoring & Detection",
-    subtitle:
-      "Actionable monitoring across identity, endpoints, email, and edge—focused on high-signal detection and response.",
-    bestFor:
-      "Organizations seeking detection maturity without building and staffing a full SOC function.",
-    whatYouGet: [
-      "Logging posture assessment (coverage and blind spots)",
-      "High-signal alert baselines aligned to organizational risk",
-      "Detection tuning to reduce false positives and operational load",
-      "Priority signals across identity, endpoint, and email",
-      "Response workflow for suspicious activity with clear ownership",
-      "Monthly reporting on trends, notable events, and risk areas",
-    ],
-    howWeOperate: [
-      "High-signal detection philosophy and scheduled tuning",
-      "Environment-specific detections over generic templates",
-      "Alerts mapped to response actions and closure evidence",
     ],
   },
   {
@@ -607,7 +583,6 @@ export default function Services() {
       { id: "backup-recovery" as const, label: "Recovery", icon: HardDrive },
       { id: "governance-compliance" as const, label: "Compliance", icon: FileCheck2 },
       { id: "edge-security" as const, label: "Edge", icon: Radar },
-      { id: "security-monitoring" as const, label: "Security Monitoring", icon: Search },
       { id: "incident-readiness" as const, label: "Incident Response", icon: AlertTriangle },
     ],
     []
@@ -619,11 +594,11 @@ export default function Services() {
     const managedIT = services.find(s => s.id === "Managed-IT");
     // Then Cybersecurity services
     const cybersecurityServices = services.filter(s => 
-      ["security-monitoring", "incident-readiness", "penetration-testing", "edge-security"].includes(s.id)
+      ["incident-readiness", "penetration-testing", "edge-security"].includes(s.id)
     );
     // Then Consulting services (everything else)
     const consultingServices = services.filter(s => 
-      !["Managed-IT", "security-monitoring", "incident-readiness", "penetration-testing", "edge-security"].includes(s.id)
+      !["Managed-IT", "incident-readiness", "penetration-testing", "edge-security"].includes(s.id)
     );
 
     return [

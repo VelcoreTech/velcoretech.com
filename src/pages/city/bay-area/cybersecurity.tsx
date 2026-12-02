@@ -132,7 +132,7 @@ export default function BayAreaCybersecurity() {
             </Button>
 
             <Button variant="outline" size="xl" asChild>
-              <Link to="/services#security-monitoring">
+              <Link to="/services/cybersecurity">
                 View Security Services
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>

@@ -96,14 +96,13 @@ const plans: Plan[] = [
     name: "Secure",
     price: "175",
     description:
-      "Hardened identity, email, and detection foundations for risk-sensitive teams.",
-    bestFor: "Organizations that require stronger security posture and proactive threat detection.",
+      "Hardened identity, email, and endpoint foundations for risk-sensitive teams.",
+    bestFor: "Organizations that require a stronger security posture.",
     features: [
       { name: "Everything in Essential", included: true, icon: Server },
       { name: "Identity & access governance (MFA/CA/admin separation)", included: true, icon: Users },
       { name: "Advanced endpoint security workflows", included: true, icon: ShieldCheck },
       { name: "Email threat protection", included: true, icon: MailCheck },
-      { name: "Monitoring + detection tuning (high-signal alerts)", included: true, icon: Radar },
       { name: "Quarterly security review", included: true, icon: ShieldCheck },
       { name: "Security policy standards (baseline)", included: true, icon: Scale },
       { name: "Security awareness / phishing training", included: true, icon: Users },
@@ -174,7 +173,6 @@ const compareRows: CompareRow[] = [
   // === SECURITY SERVICES - Add-on for Essential/Secure, included in Secure/Complete ===
   { id: "governance-compliance", label: "Governance & Compliance Readiness", icon: FileCheck2, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "check" }, href: "/services/audit-ready#governance-compliance" },
   { id: "edge-security", label: "Edge Security (DNS/WAF/DDoS)", icon: Globe, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/edge#edge-security" },
-  { id: "security-monitoring", label: "Security Monitoring & Detection", icon: Search, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#security-operations" },
   { id: "incident-readiness", label: "Incident Readiness & Response Planning", icon: ClipboardCheck, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#incident-readiness" },
   { id: "email-security", label: "Email Threat Protection", icon: MailCheck, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#email-security" },
 
