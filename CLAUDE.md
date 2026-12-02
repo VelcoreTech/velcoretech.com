@@ -6,8 +6,8 @@ architecture and a small Node API for the contact form.
 
 `README.md` is the SEO/routing handbook (URL rules, city-hub pattern, Helmet/JSON-LD
 requirements). This file is the operational handbook (where things live, how to deploy,
-how mail flows). **`ROADMAP.md` is the prioritized improvement backlog** — check it
-before starting new work; mark items `[x]` as you finish them.
+how mail flows). **The backlog is GitHub issues** (label `roadmap`; see `ROADMAP.md` for the
+link) — check it before starting new work and close issues as you finish them.
 
 ---
 
