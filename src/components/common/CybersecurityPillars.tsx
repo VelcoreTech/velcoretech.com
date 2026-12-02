@@ -15,7 +15,6 @@ import {
   Terminal,
   Users,
   FileCheck,
-  Award,
   MailCheck,
   Monitor,
   Globe,
@@ -72,7 +71,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
           ],
           outcomes: [
             "Clear visibility into your entire vulnerability landscape",
-            "50% faster remediation through risk-based prioritization",
+            "Faster remediation through risk-based prioritization",
             "Reduced attack surface with continuous identification of weaknesses",
             "Compliance evidence for regulatory audits and assessments",
           ],
@@ -139,7 +138,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Continuous rule tuning to reduce false positives and improve signal-to-noise",
           ],
           outcomes: [
-            "Real-time threat detection with average containment under 30 minutes",
+            "Real-time threat detection with rapid containment",
             "Reduced alert fatigue through signal optimization",
             "Comprehensive audit trail for compliance and investigations",
             "24/7 peace of mind with professional security monitoring",
@@ -173,7 +172,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Integration with SIEM and SOAR for coordinated response",
           ],
           outcomes: [
-            "Sub-minute detection and response to endpoint threats",
+            "Rapid detection and response to endpoint threats",
             "Complete visibility into endpoint activity and attacks",
             "Reduced dwell time with automated containment",
             "Forensic-ready data for investigations and compliance",
@@ -207,7 +206,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Purview compliance and data loss prevention (DLP) assessment",
           ],
           outcomes: [
-            "Hardened M365 tenant with 90% reduction in common misconfigurations",
+            "Hardened M365 tenant with fewer common misconfigurations",
             "Clear roadmap for security improvements aligned to Microsoft best practices",
             "Improved protection against email-based threats and data leaks",
             "Compliance with regulatory requirements for M365 environments",
@@ -241,7 +240,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Quarterly security newsletters and awareness communications",
           ],
           outcomes: [
-            "50-70% reduction in phishing click rates within 6 months",
+            "Reduced phishing click rates over time",
             "Improved security culture with employees as active defenders",
             "Compliance with regulatory training requirements",
             "Measurable reduction in security incidents caused by human error",
@@ -357,7 +356,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
                           key={compliance}
                           className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium bg-primary/10 text-primary/90 border border-primary/20"
                         >
-                          <Award className="h-2.5 w-2.5" />
+                          <FileCheck className="h-2.5 w-2.5" />
                           {compliance}
                         </span>
                       ))}
@@ -681,7 +680,7 @@ function MobileExpandedContent({
               key={compliance}
               className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium bg-primary/10 text-primary/90 border border-primary/20"
             >
-              <Award className="h-2.5 w-2.5" />
+              <FileCheck className="h-2.5 w-2.5" />
               {compliance}
             </span>
           ))}

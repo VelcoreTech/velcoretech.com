@@ -25,7 +25,6 @@ import {
   Scale,
   AlertCircle,
   FileCheck,
-  Award,
   Network,
 } from "lucide-react";
 
@@ -273,7 +272,7 @@ export default function ManagedIT() {
                 <span className="text-sm font-medium">NIST 800-53</span>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/5 border border-primary/10">
-                <Award className="h-4 w-4 text-primary" />
+                <FileCheck className="h-4 w-4 text-primary" />
                 <span className="text-sm font-medium">ISO 27001</span>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary/5 border border-primary/10">

@@ -61,7 +61,7 @@ export function ProcessExpandable({ steps, showHeader = true, className = "" }: 
     > = {
       "Baseline & Risk Mapping": {
         methodology: [
-          "We conduct 20+ point controls assessment across 6 security domains",
+          "We conduct a controls assessment across core security domains",
           "Mapped to industry frameworks (NIST, CIS, MITRE ATT&CK)",
           "Technical validation through automated and manual testing",
           "Risk scoring by business impact and exploitability",
@@ -94,7 +94,7 @@ export function ProcessExpandable({ steps, showHeader = true, className = "" }: 
         outcomes: [
           "Reduced attack surface through consistent control enforcement",
           "Clear separation of duties and privileged access boundaries",
-          "Measurable security posture improvement within 90 days",
+          "Measurable security posture improvement",
         ],
         deliverables: [
           "Hardened configuration baselines for all systems",
@@ -109,7 +109,7 @@ export function ProcessExpandable({ steps, showHeader = true, className = "" }: 
       },
       "Operate With Cadence": {
         methodology: [
-          "Continuous monitoring with 24/7 threat detection",
+          "Continuous monitoring with threat detection",
           "Weekly vulnerability scanning and patch management",
           "Monthly security posture reviews and reporting",
           "Quarterly access certification campaigns",

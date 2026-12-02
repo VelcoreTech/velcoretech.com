@@ -14,7 +14,6 @@ const footerLinks = {
     { name: "About Velcore Tech", href: "/about" },
     { name: "Industries", href: "/industries" },
     { name: "Services", href: "/services" },
-    { name: "Case Studies", href: "/case-studies" },
     { name: "Resources", href: "/resources" },
     { name: "Contact", href: "/contact" },
   ],

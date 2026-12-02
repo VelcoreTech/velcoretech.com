@@ -19,14 +19,7 @@ import {
   // UI icons
   ArrowRight,
 
-  // Metrics icons - more appropriate
-  Handshake,        // Client Retention (partnership)
-  Timer,            // Response Time (<15 min)
-  Headset,          // Issues Resolved (first call support)
-  TrendingDown,     // Cost Reduction (29% savings)
-
   // Trust block icons
-  Award,
   ClipboardCheck,
   FileCheck2,
   Cloud,
@@ -49,27 +42,6 @@ import heroBgLarge from "@/assets/vt-bg-large.webp";
 
 const OG_IMAGE = "https://velcoretech.com/og-image.png";
 const CANONICAL = "https://velcoretech.com/";
-
-// Animation variants
-const fadeInUp = {
-  initial: { opacity: 0, y: 20 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true },
-  transition: { duration: 0.5 }
-};
-
-const staggerChildren = {
-  whileInView: { transition: { staggerChildren: 0.1 } }
-};
-
-// Card styling constants
-const CARD_BASE = "rounded-3xl bg-card p-7 flex flex-col h-full";
-const GLOW_CARD =
-  "border border-border " +
-  "transition-[border-color,box-shadow] duration-200 " +
-  "hover:border-primary/30 hover:ring-1 hover:ring-primary/20 " +
-  "hover:shadow-[0_0_0_1px_hsl(var(--primary)/0.14),0_0_18px_hsl(var(--primary)/0.10)] " +
-  "transform-gpu will-change-[box-shadow]";
 
 type ValueProp = {
   icon: LucideIcon;
@@ -107,13 +79,6 @@ const valueProps: ValueProp[] = [
 
 export default function Home() {
   const [imageLoaded, setImageLoaded] = useState(false);
-
-  const metrics = [
-    { label: "Client Retention", value: "98%", description: "Annual contract renewal rate", icon: Handshake },
-    { label: "Response Time", value: "<15 min", description: "For critical incidents", icon: Timer },
-    { label: "Issues Resolved", value: "96%", description: "Resolved on first call", icon: Headset },
-    { label: "Cost Reduction", value: "29%", description: "Average IT cost reduction", icon: TrendingDown },
-  ];
 
   return (
     <Layout>
@@ -292,7 +257,7 @@ export default function Home() {
                   { icon: ShieldCheck, label: "SOC 2 Readiness" },
                   { icon: Shield, label: "HIPAA-aware" },
                   { icon: ClipboardCheck, label: "NIST CSF" },
-                  { icon: Award, label: "ISO 27001-aligned" },
+                  { icon: FileCheck2, label: "ISO 27001-aligned" },
                   { icon: FileCheck2, label: "CIS Controls" },
                 ].map(({ icon: Icon, label }) => (
                   <span
@@ -335,55 +300,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Metrics Section with Header */}
-      <section className="section-padding bg-background">
-        <div className="container-tight">
-          {/* Header matching the "Services" section style */}
-          <div className="text-center mb-12">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5 }}
-            >
-              
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight mb-4">
-                Results You Can Count On
-                <span className="text-gradient block mt-2">Measurable Impact</span>
-              </h2>
-
-              <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-                Real metrics from real clients—proof that security-first IT delivers tangible business outcomes.
-              </p>
-            </motion.div>
-          </div>
-
-          <motion.div 
-            variants={staggerChildren}
-            initial="initial"
-            whileInView="whileInView"
-            viewport={{ once: true }}
-            className="grid grid-cols-2 lg:grid-cols-4 gap-6"
-          >
-            {metrics.map((metric) => (
-              <motion.div
-                key={metric.label}
-                variants={fadeInUp}
-                className={[CARD_BASE, GLOW_CARD, "text-center p-6 bg-card/70"].join(" ")}
-              >
-                <metric.icon className="h-8 w-8 text-primary mx-auto mb-3" />
-                <div className="text-3xl md:text-4xl font-bold text-primary mb-1">{metric.value}</div>
-                <div className="font-semibold mb-1">{metric.label}</div>
-                <div className="text-sm text-muted-foreground">{metric.description}</div>
-              </motion.div>
-            ))}
-          </motion.div>
-        </div>
-      </section>
-
       {/* Services */}
       <section className="section-padding bg-background">
         <div className="container-tight">
-          {/* Enhanced header matching the Metrics section style */}
+          {/* Section header */}
           <div className="text-center mb-12">
             <motion.div
               initial={{ opacity: 0, y: 20 }}

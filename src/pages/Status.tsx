@@ -59,7 +59,7 @@ const initialComponents: StatusComponent[] = [
   {
     id: "support",
     name: "Client Support",
-    description: "Help-desk response within published SLAs",
+    description: "Help-desk and client support",
     icon: Shield,
     status: "operational",
   },

@@ -31,7 +31,6 @@ const Industries = lazy(() => import(/* webpackPrefetch: true */ "@/pages/Indust
 const About = lazy(() => import(/* webpackPrefetch: true */ "@/pages/About"));
 const Contact = lazy(() => import(/* webpackPrefetch: true */ "@/pages/Contact"));
 const Assessment = lazy(() => import(/* webpackPrefetch: true */ "@/pages/Assessment"));
-const CaseStudies = lazy(() => import(/* webpackPrefetch: true */ "@/pages/CaseStudies"));
 const Resources = lazy(() => import(/* webpackPrefetch: true */ "@/pages/resources"));
 const ResourcePost = lazy(() => import(/* webpackPrefetch: true */ "@/pages/resources/ResourcePost"));
 const Status = lazy(() => import(/* webpackPrefetch: true */ "@/pages/Status"));
@@ -233,7 +232,6 @@ function AppShell() {
             <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/assessment" element={<Assessment />} />
-            <Route path="/case-studies" element={<CaseStudies />} />
             <Route path="/resources" element={<Resources />} />
             <Route path="/resources/:slug" element={<ResourcePost />} />
             <Route path="/status" element={<Status />} />

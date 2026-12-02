@@ -13,7 +13,6 @@ import {
   Cloud,
   Users,
   FileCheck,
-  Award,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SectionHeader } from "@/components/common/SectionHeader";
@@ -65,8 +64,8 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
             "Security awareness training aligned with HIPAA and NIST requirements",
           ],
           outcomes: [
-            "90%+ first-contact resolution rate for common issues",
-            "Average response time under 30 minutes for priority tickets",
+            "First-contact resolution for common issues",
+            "Prioritized response for urgent tickets",
             "Reduced employee downtime with faster issue resolution",
             "Compliant user access management with complete audit trails",
           ],
@@ -99,7 +98,7 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
             "Incident response planning and tabletop exercise facilitation",
           ],
           outcomes: [
-            "Real-time threat detection with average containment under 15 minutes",
+            "Real-time threat detection with rapid containment",
             "NIST 800-53 and HIPAA-compliant security posture",
             "Reduced attack surface with continuous vulnerability management",
             "Audit-ready evidence for ISO 27001 certification and renewal",
@@ -133,8 +132,8 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
             "Quarterly network health assessments with remediation planning",
           ],
           outcomes: [
-            "99.9% network uptime with proactive issue detection",
-            "30% reduction in network-related incidents through preventive maintenance",
+            "Network availability protected by proactive issue detection",
+            "Fewer network-related incidents through preventive maintenance",
             "HIPAA-compliant network architecture with ePHI traffic isolation",
             "Comprehensive audit trails meeting ISO 27001 requirements",
           ],
@@ -167,8 +166,8 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
             "Disaster recovery testing and failover validation",
           ],
           outcomes: [
-            "Critical servers patched within 7 days of release",
-            "30% average cloud cost reduction through right-sizing and reservations",
+            "Critical servers patched promptly after release",
+            "Cloud cost reduction through right-sizing and reservations",
             "HIPAA-compliant server configurations with full audit trails",
             "Compliant, hardened server configurations meeting ISO 27001 standards",
           ],
@@ -201,8 +200,8 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
             "Post-migration optimization and governance framework setup",
           ],
           outcomes: [
-            "30-50% reduction in infrastructure costs post-migration",
-            "Zero-data-loss migrations with validated rollback capabilities",
+            "Infrastructure cost reduction post-migration",
+            "Migrations protected by validated rollback capabilities",
             "HIPAA-compliant cloud architecture with ePHI protection",
             "ISO 27001-ready cloud governance framework",
           ],
@@ -343,7 +342,7 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
                           key={compliance}
                           className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium bg-primary/10 text-primary/90 border border-primary/20"
                         >
-                          <Award className="h-2.5 w-2.5" />
+                          <FileCheck className="h-2.5 w-2.5" />
                           {compliance}
                         </span>
                       ))}
@@ -654,7 +653,7 @@ function MobileExpandedContent({
               key={compliance}
               className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium bg-primary/10 text-primary/90 border border-primary/20"
             >
-              <Award className="h-2.5 w-2.5" />
+              <FileCheck className="h-2.5 w-2.5" />
               {compliance}
             </span>
           ))}
