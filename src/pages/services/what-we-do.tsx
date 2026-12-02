@@ -607,7 +607,7 @@ export default function Services() {
       { id: "backup-recovery" as const, label: "Recovery", icon: HardDrive },
       { id: "governance-compliance" as const, label: "Compliance", icon: FileCheck2 },
       { id: "edge-security" as const, label: "Edge", icon: Radar },
-      { id: "security-monitoring" as const, label: "SOC I/II", icon: Search },
+      { id: "security-monitoring" as const, label: "Security Monitoring", icon: Search },
       { id: "incident-readiness" as const, label: "Incident Response", icon: AlertTriangle },
     ],
     []

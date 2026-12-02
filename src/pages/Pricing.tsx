@@ -174,7 +174,7 @@ const compareRows: CompareRow[] = [
   // === SECURITY SERVICES - Add-on for Essential/Secure, included in Secure/Complete ===
   { id: "governance-compliance", label: "Governance & Compliance Readiness", icon: FileCheck2, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "check" }, href: "/services/audit-ready#governance-compliance" },
   { id: "edge-security", label: "Edge Security (DNS/WAF/DDoS)", icon: Globe, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/edge#edge-security" },
-  { id: "security-monitoring", label: "Security Monitoring & Detection (SOC I/II)", icon: Search, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#security-operations" },
+  { id: "security-monitoring", label: "Security Monitoring & Detection", icon: Search, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#security-operations" },
   { id: "incident-readiness", label: "Incident Readiness & Response Planning", icon: ClipboardCheck, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#incident-readiness" },
   { id: "email-security", label: "Email Threat Protection", icon: MailCheck, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#email-security" },
 
