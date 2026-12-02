@@ -132,7 +132,7 @@ export default function BayAreaCloudMigration() {
           <SectionHeader
             badge="Bay Area Cloud Migration"
             title="Cloud Migrations That Don’t Break Security or Operations"
-            description="We migrate Bay Area organizations to Microsoft 365 and modern cloud platforms with identity-first controls, governance, and a clean cutover plan—so the environment is stable on day one."
+            description="For Bay Area organizations moving to Microsoft 365 or a modern cloud platform, we plan the cutover around identity-first controls and governance, so the environment is stable on day one."
           />
 
           <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">

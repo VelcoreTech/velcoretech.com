@@ -14,9 +14,6 @@ import {
   Linkedin,
   Twitter,
   Globe,
-  Server,
-  ShieldCheck,
-  Presentation,
 } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
@@ -64,43 +61,6 @@ const values = [
   },
 ];
 
-const capabilities = [
-  {
-    category: "Managed IT",
-    icon: Server,
-    items: [
-      "Infrastructure monitoring with a clear escalation path",
-      "Patch governance and scheduled maintenance windows",
-      "Help desk support with escalation paths and accountable ownership",
-      "Endpoint standards and lifecycle management",
-      "Asset inventory and operational health visibility",
-      "Executive reporting on risk, reliability, and priority workstreams",
-    ],
-  },
-  {
-    category: "Cybersecurity",
-    icon: ShieldCheck,
-    items: [
-      "Security monitoring and alerting",
-      "Identity governance: MFA, Conditional Access, least privilege",
-      "Endpoint detection and response (EDR) with threat containment",
-      "Vulnerability management with vetted penetration-testing partners",
-      "Incident response planning and tabletop exercises",
-      "Compliance alignment with HIPAA, NIST, and ISO frameworks",
-    ],
-  },
-  {
-    category: "Management Consulting",
-    icon: Presentation,
-    items: [
-      "vCIO strategic advisory and technology roadmap planning",
-      "IT budget planning and vendor management oversight",
-      "Compliance program development (SOC 2, HIPAA, NIST, ISO)",
-      "Quarterly business reviews with leadership team",
-      "Board-ready reporting on IT performance and risk posture",
-    ],
-  },
-];
 
 const team = [
   {
@@ -243,45 +203,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* Capabilities */}
-      <section className="py-20 bg-card">
-        <div className="container-tight">
-          <SectionHeader
-            badge="Capabilities"
-            title="What We Deliver"
-            description="Enterprise-grade capabilities delivered with operational discipline."
-          />
-
-          <motion.div 
-            variants={staggerChildren}
-            initial="initial"
-            whileInView="whileInView"
-            viewport={{ once: true }}
-            className="grid md:grid-cols-3 gap-4 mt-16"
-          >
-            {capabilities.map((capability) => (
-              <motion.div
-                key={capability.category}
-                variants={fadeInUp}
-                className={[CARD_BASE, GLOW_CARD, "p-6 bg-background/60"].join(" ")}
-              >
-                <div className="flex items-center gap-2 mb-4">
-                  <capability.icon className="h-5 w-5 text-primary" />
-                  <h3 className="text-lg font-semibold">{capability.category}</h3>
-                </div>
-                <ul className="space-y-2">
-                  {capability.items.map((item) => (
-                    <li key={item} className="flex items-start gap-2 text-sm text-muted-foreground">
-                      <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </motion.div>
-            ))}
-          </motion.div>
-        </div>
-      </section>
 
       {/* Values */}
       <section className="py-20 bg-card">
@@ -342,7 +263,7 @@ export default function About() {
               >
                 <SectionHeader
                   badge="Leadership"
-                  description="The people accountable for delivery, strategy, and client outcomes at Velcore Tech."
+                  description="Who you will be working with."
                 />
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto mt-12">

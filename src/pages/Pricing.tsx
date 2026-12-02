@@ -221,7 +221,7 @@ const additionalInfo = [
   "Projects and hardware billed separately",
   "Month-to-month and annual options available",
   "Nonprofit pricing available (premium service, mission-aligned rates)",
-  "All plans include remote-first delivery; on-site available as needed",
+  "All plans include remote-first delivery",
 ];
 
 function useMediaQuery(query: string) {

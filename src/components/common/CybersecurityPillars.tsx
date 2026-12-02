@@ -72,7 +72,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
           outcomes: [
             "Clear visibility into your entire vulnerability landscape",
             "Faster remediation through risk-based prioritization",
-            "Reduced attack surface with continuous identification of weaknesses",
+            "Reduced attack surface through scheduled scanning and validation of fixes",
             "Compliance evidence for regulatory audits and assessments",
           ],
           deliverables: [

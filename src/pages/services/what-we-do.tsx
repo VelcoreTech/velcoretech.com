@@ -347,7 +347,7 @@ const services: Service[] = [
       "Monthly reporting on trends, notable events, and risk areas",
     ],
     howWeOperate: [
-      "High-signal detection philosophy and continuous tuning",
+      "High-signal detection philosophy and scheduled tuning",
       "Environment-specific detections over generic templates",
       "Alerts mapped to response actions and closure evidence",
     ],
