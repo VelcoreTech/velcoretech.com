@@ -322,28 +322,6 @@ export default function MontereyBayManagedIT() {
               </Link>
 
               <Link
-                to={`/city/monterey-bay/cybersecurity${getTrackingParams('monterey-bay-managed-it', 'related', 'cybersecurity')}`}
-                className="group rounded-2xl border border-border bg-background/60 p-5 hover:bg-background transition-colors"
-              >
-                <div className="flex items-center gap-2 mb-2">
-                  <Shield className="h-4 w-4 text-primary" />
-                  <div className="font-semibold group-hover:text-primary transition-colors">Monterey Bay Cybersecurity</div>
-                </div>
-                <div className="text-sm text-muted-foreground">Local hardening and readiness improvements.</div>
-              </Link>
-
-              <Link
-                to={`/city/monterey-bay/edge-security${getTrackingParams('monterey-bay-managed-it', 'related', 'edge')}`}
-                className="group rounded-2xl border border-border bg-background/60 p-5 hover:bg-background transition-colors"
-              >
-                <div className="flex items-center gap-2 mb-2">
-                  <Globe className="h-4 w-4 text-primary" />
-                  <div className="font-semibold group-hover:text-primary transition-colors">Monterey Bay Edge Security</div>
-                </div>
-                <div className="text-sm text-muted-foreground">DNS hardening, WAF, DDoS protections.</div>
-              </Link>
-
-              <Link
                 to={`/city/monterey-bay${getTrackingParams('monterey-bay-managed-it', 'related', 'hub')}`}
                 className="group rounded-2xl border border-border bg-background/60 p-5 hover:bg-background transition-colors"
               >

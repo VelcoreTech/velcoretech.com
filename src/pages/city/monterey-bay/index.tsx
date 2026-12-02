@@ -60,27 +60,6 @@ const localServices = [
     to: "/city/monterey-bay/managed-it",
     icon: Server,
   },
-  {
-    title: "Cybersecurity",
-    description:
-      "Hardening, monitoring strategy, and incident readiness to reduce cyber risk.",
-    to: "/city/monterey-bay/cybersecurity",
-    icon: Lock,
-  },
-  {
-    title: "Cloud Migration",
-    description:
-      "Microsoft 365 / cloud transitions with governance, cutover planning, and stability.",
-    to: "/city/monterey-bay/cloud-migration",
-    icon: Cloud,
-  },
-  {
-    title: "Edge Security",
-    description:
-      "DNS/WAF/DDoS controls with Cloudflare-focused governance and exposure reduction.",
-    to: "/city/monterey-bay/edge-security",
-    icon: Globe,
-  },
 ];
 
 function Breadcrumbs() {

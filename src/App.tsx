@@ -77,9 +77,6 @@ const BayAreaEdgeSecurity = lazy(() => import("@/pages/city/bay-area/edge-securi
  */
 const MontereyBay = lazy(() => import("@/pages/city/monterey-bay"));
 const MontereyBayManagedIT = lazy(() => import("@/pages/city/monterey-bay/managed-it"));
-const MontereyBayCybersecurity = lazy(() => import("@/pages/city/monterey-bay/cybersecurity"));
-const MontereyBayCloudMigration = lazy(() => import("@/pages/city/monterey-bay/cloud-migration"));
-const MontereyBayEdgeSecurity = lazy(() => import("@/pages/city/monterey-bay/edge-security"));
 
 /**
  * Handles:
@@ -258,9 +255,6 @@ function AppShell() {
             <Route path="/city/monterey-bay">
               <Route index element={<MontereyBay />} />
               <Route path="managed-it" element={<MontereyBayManagedIT />} />
-              <Route path="cybersecurity" element={<MontereyBayCybersecurity />} />
-              <Route path="cloud-migration" element={<MontereyBayCloudMigration />} />
-              <Route path="edge-security" element={<MontereyBayEdgeSecurity />} />
             </Route>
             {/* 404 */}
             <Route path="*" element={<NotFound />} />

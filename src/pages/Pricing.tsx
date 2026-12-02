@@ -518,7 +518,7 @@ export default function Pricing() {
           <SectionHeader
             badge="Plan Comparison"
             title="Side-by-Side Feature Comparison"
-            description="See exactly what's included in each plan. Secure is the recommended starting point for most teams. Move to Complete when governance, compliance, or priority response becomes a requirement."
+            description="See exactly what's included in each plan. Secure is the recommended starting point for most teams. Move to Complete when governance or compliance becomes a requirement."
           />
 
           {/* MOBILE VIEW - swipeable table */}
