@@ -1,3 +1,8 @@
+/* ----------------------------------------------------------------------------
+ * UNPUBLISHED 2026-12-02: removed from src/App.tsx routing, the sitemap and all
+ * internal links. The copy was a city-swapped clone of the Santa Cruz page.
+ * Kept for a rewrite with genuinely local content; re-add the route only then.
+ * -------------------------------------------------------------------------- */
 import { motion } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";

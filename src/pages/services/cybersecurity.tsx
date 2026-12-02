@@ -182,7 +182,7 @@ export default function Cybersecurity() {
       },
       {
         title: "Contracting",
-        desc: "Annual & monthly ongoing security operations with continuous monitoring and improvement.",
+        desc: "Annual or monthly agreements for ongoing security operations: monitoring and improvement on an agreed cadence.",
         icon: RefreshCcw,
         bullets: [
           "Operating cadence + standards + continuous improvement",
@@ -210,7 +210,7 @@ export default function Cybersecurity() {
     () => [
       { icon: ClipboardCheck, title: "Baseline", desc: "Asset inventory, vulnerability scan, and security posture review." },
       { icon: Shield, title: "Standardize", desc: "Define and enforce security controls across identity, endpoints, and cloud." },
-      { icon: Radar, title: "Monitor", desc: "Continuous monitoring, threat detection, and incident response readiness." },
+      { icon: Radar, title: "Monitor", desc: "Monitoring and alerting, threat detection, and incident response readiness." },
     ],
     []
   );
@@ -225,7 +225,7 @@ export default function Cybersecurity() {
         />
         <link rel="canonical" href={CANONICAL} />
         <meta property="og:title" content="Cybersecurity | Velcore Tech" />
-        <meta property="og:description" content="Comprehensive security services with continuous monitoring, testing, and compliance expertise." />
+        <meta property="og:description" content="Security services: monitoring and alerting, testing, and compliance expertise." />
         <meta property="og:url" content={CANONICAL} />
         <meta property="og:image" content={OG_IMAGE} />
         <meta name="twitter:card" content="summary_large_image" />

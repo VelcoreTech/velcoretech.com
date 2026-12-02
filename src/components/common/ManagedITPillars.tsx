@@ -85,7 +85,7 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
         step: "02",
         shortTitle: "MSSP IT",
         fullTitle: "Managed Security Services & Threat Protection",
-        description: "Continuous security monitoring, threat detection, and response—protecting your business from evolving cyber threats.",
+        description: "Security monitoring, alerting, and response tooling—protecting your business from evolving cyber threats.",
         icon: Shield,
         compliance: ["HIPAA Security Rule", "NIST 800-53", "ISO 27001"],
         details: {
@@ -98,7 +98,7 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
             "Incident response planning and tabletop exercise facilitation",
           ],
           outcomes: [
-            "Real-time threat detection with rapid containment",
+            "Alerting from tuned detection rules, with containment support when an incident is confirmed",
             "NIST 800-53 and HIPAA-compliant security posture",
             "Reduced attack surface with continuous vulnerability management",
             "Audit-ready evidence for ISO 27001 certification and renewal",

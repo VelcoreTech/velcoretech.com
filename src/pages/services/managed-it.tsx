@@ -73,7 +73,7 @@ const processStepsExpandable = [
     step: "03",
     shortTitle: "Execute",
     fullTitle: "Operate With Cadence",
-    description: "Continuous monitoring and improvement over time.",
+    description: "Ongoing monitoring and improvement over time.",
     icon: ClipboardCheck,
   },
 ];

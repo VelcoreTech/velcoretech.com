@@ -65,7 +65,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Automated and manual vulnerability scanning across network, applications, and cloud",
             "Risk-based prioritization by exploitability, asset criticality, and business impact",
             "Integration with patch management workflows for streamlined remediation",
-            "Continuous monitoring with weekly/daily scan cadence options",
+            "Scheduled scanning with weekly or daily cadence options",
             "Compliance mapping to HIPAA, NIST, and ISO requirements",
             "Validation scanning to confirm remediation effectiveness",
           ],
@@ -138,7 +138,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Continuous rule tuning to reduce false positives and improve signal-to-noise",
           ],
           outcomes: [
-            "Real-time threat detection with rapid containment",
+            "Alerting from tuned detection rules, with containment support when an incident is confirmed",
             "Reduced alert fatigue through signal optimization",
             "Comprehensive audit trail for compliance and investigations",
             "Peace of mind from professionally managed security monitoring",
@@ -159,7 +159,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
         step: "04",
         shortTitle: "Endpoint Detection",
         fullTitle: "Advanced Endpoint Detection & Response",
-        description: "Continuous monitoring and response across all endpoints to detect, investigate, and mitigate threats in real-time.",
+        description: "EDR on managed endpoints that monitors process behavior, alerts on suspicious activity, and can isolate a device for investigation.",
         icon: Monitor,
         compliance: ["HIPAA", "NIST 800-53", "ISO 27001"],
         details: {

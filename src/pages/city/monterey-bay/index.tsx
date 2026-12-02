@@ -57,8 +57,29 @@ const localServices = [
     title: "Managed IT",
     description:
       "Operations, patching, support, and standards for predictable day-to-day IT.",
-    to: "/city/monterey-bay/managed-it",
+    to: "/services/managed-it",
     icon: Server,
+  },
+  {
+    title: "Cybersecurity",
+    description:
+      "Hardening, monitoring strategy, and incident readiness to reduce cyber risk.",
+    to: "/services/cybersecurity",
+    icon: Lock,
+  },
+  {
+    title: "Cloud Migration",
+    description:
+      "Microsoft 365 / cloud transitions with governance, cutover planning, and stability.",
+    to: "/services/cloud",
+    icon: Cloud,
+  },
+  {
+    title: "Edge Security",
+    description:
+      "DNS/WAF/DDoS controls with Cloudflare-focused governance and exposure reduction.",
+    to: "/services/edge",
+    icon: Globe,
   },
 ];
 
@@ -220,7 +241,7 @@ export default function MontereyBay() {
           <SectionHeader
             badge="Local Services"
             title="Start With the Service You Need"
-            description="Choose a Monterey Bay-specific service page for scope, outcomes, and how we deliver across your environment."
+            description="Choose a service page for scope, outcomes, and how we deliver across your environment."
           />
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">

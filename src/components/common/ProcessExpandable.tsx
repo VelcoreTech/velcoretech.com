@@ -109,7 +109,7 @@ export function ProcessExpandable({ steps, showHeader = true, className = "" }: 
       },
       "Operate With Cadence": {
         methodology: [
-          "Continuous monitoring with threat detection",
+          "Monitoring and alerting with threat detection rules",
           "Weekly vulnerability scanning and patch management",
           "Monthly security posture reviews and reporting",
           "Quarterly access certification campaigns",

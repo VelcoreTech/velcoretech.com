@@ -76,7 +76,6 @@ const BayAreaEdgeSecurity = lazy(() => import("@/pages/city/bay-area/edge-securi
  * Local SEO: Monterey Bay
  */
 const MontereyBay = lazy(() => import("@/pages/city/monterey-bay"));
-const MontereyBayManagedIT = lazy(() => import("@/pages/city/monterey-bay/managed-it"));
 
 /**
  * Handles:
@@ -254,7 +253,6 @@ function AppShell() {
             {/* Local SEO pages - Monterey Bay */}
             <Route path="/city/monterey-bay">
               <Route index element={<MontereyBay />} />
-              <Route path="managed-it" element={<MontereyBayManagedIT />} />
             </Route>
             {/* 404 */}
             <Route path="*" element={<NotFound />} />
