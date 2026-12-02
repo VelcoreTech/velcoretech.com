@@ -24,15 +24,15 @@ export default function AiAssistantsForSmb() {
 
       <h2 id="use-cases">The use cases that actually pay off for SMBs</h2>
       <p>
-        Not all AI use cases are equal. These are the ones where we've seen real, measurable return
+        Not all AI use cases are equal. These are the use cases most likely to deliver measurable return
         for teams in the 10–200 person range:
       </p>
       <ul>
         <li>
           <strong>Internal knowledge retrieval</strong> — "What's our offboarding procedure for
           contractors?" or "What does our MSA say about SLA credits?" An assistant grounded in your
-          policies and runbooks answers in seconds. This alone cuts interruptions to senior staff by
-          30–50% in our experience.
+          policies and runbooks answers in seconds. This keeps routine questions from reaching
+          senior staff at all.
         </li>
         <li>
           <strong>Draft generation for repetitive communication</strong> — Status updates, incident
@@ -118,8 +118,8 @@ export default function AiAssistantsForSmb() {
       </ol>
       <p>
         If you're unsure which task to start with or how to set up the knowledge grounding correctly,
-        that's exactly the conversation we have during an AI consultation engagement. Most clients
-        leave with a clear first use case and a deployment plan they can execute in under two weeks.
+        that's exactly the conversation we have during an AI consultation engagement. The goal is a
+        clear first use case and a deployment plan your team can execute.
       </p>
     </>
   );

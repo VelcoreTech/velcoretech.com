@@ -11,9 +11,8 @@ export default function ItOffboardingChecklist() {
       <h2 id="why-offboarding-matters">Why offboarding is a security event, not just HR admin</h2>
       <p>
         The average time between an employee's last day and the deactivation of their accounts is
-        longer than most security teams want to admit. In organizations without a formal
-        offboarding process, we regularly find accounts that have been active for 30, 60, or 90
-        days after someone left. In several cases, we've found accounts that were never disabled.
+        longer than most security teams want to admit. Accounts can stay active for weeks or months after
+        someone leaves, and some are never disabled at all.
       </p>
       <p>
         The risk isn't hypothetical. Former employees with retained access have been responsible

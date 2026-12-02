@@ -185,7 +185,7 @@ const services: Service[] = [
     bestFor:
       "Organizations that require reliable operations, clear ownership, and predictable service delivery.",
     whatYouGet: [
-      "24/7 monitoring and incident response with defined SLAs",
+      "Monitoring and alerting with a clear escalation path",
       "Patch and update governance with scheduled maintenance windows",
       "Help desk support with escalation paths and accountable ownership",
       "Endpoint standards (Windows/macOS) and lifecycle management",
@@ -333,7 +333,7 @@ const services: Service[] = [
   {
     id: "security-monitoring",
     icon: Search,
-    title: "Security Monitoring & Detection (SOC I/II)",
+    title: "Security Monitoring & Detection",
     subtitle:
       "Actionable monitoring across identity, endpoints, email, and edge—focused on high-signal detection and response.",
     bestFor:

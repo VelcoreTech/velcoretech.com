@@ -452,7 +452,7 @@ export default function Industries() {
                 icon: Clock,
                 title: "Operational Reliability",
                 description:
-                  "24/7 monitoring, patch governance, and recovery readiness for critical operations.",
+                  "Monitoring, patch governance, and recovery readiness for critical operations.",
               },
               {
                 icon: ClipboardCheck,

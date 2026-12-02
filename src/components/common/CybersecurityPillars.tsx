@@ -125,12 +125,12 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
         step: "03",
         shortTitle: "SOC I Operation",
         fullTitle: "Security Information and Event Management (SIEM)",
-        description: "24/7 security monitoring, threat detection, and incident response through enterprise-grade SIEM operations.",
+        description: "Security monitoring and threat detection with prioritized alerting.",
         icon: Radar,
         compliance: ["HIPAA", "NIST 800-53", "ISO 27001", "SOC 2"],
         details: {
           whatWeDo: [
-            "24/7 security monitoring with enterprise SIEM platform",
+            "Security event monitoring and alerting",
             "Custom detection rules tailored to your environment and threat landscape",
             "Threat hunting for advanced persistent threats and indicators of compromise",
             "Incident triage, investigation, and containment support",
@@ -141,7 +141,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Real-time threat detection with rapid containment",
             "Reduced alert fatigue through signal optimization",
             "Comprehensive audit trail for compliance and investigations",
-            "24/7 peace of mind with professional security monitoring",
+            "Peace of mind from professionally managed security monitoring",
           ],
           deliverables: [
             "Monthly SOC operations report (alerts, incidents, response times)",

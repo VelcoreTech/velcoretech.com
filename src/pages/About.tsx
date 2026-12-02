@@ -69,7 +69,7 @@ const capabilities = [
     category: "Managed IT",
     icon: Server,
     items: [
-      "24/7 infrastructure monitoring and incident response with defined SLAs",
+      "Infrastructure monitoring with a clear escalation path",
       "Patch governance and scheduled maintenance windows",
       "Help desk support with escalation paths and accountable ownership",
       "Endpoint standards and lifecycle management",

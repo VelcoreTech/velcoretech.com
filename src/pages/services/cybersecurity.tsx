@@ -187,7 +187,7 @@ export default function Cybersecurity() {
         bullets: [
           "Operating cadence + standards + continuous improvement",
           "Executive reporting + quarterly risk review",
-          "24/7 monitoring and incident response",
+          "Security monitoring and alerting",
         ],
         cta: { label: "Talk to Us", to: "/contact", variant: "outline" },
       },
@@ -253,7 +253,7 @@ export default function Cybersecurity() {
             </h1>
 
             <p className="text-xl md:text-2xl text-muted-foreground max-w-3xl leading-relaxed mx-auto">
-                We monitor, detect, and respond to threats around the clock—so your business stays resilient in the face of evolving cyber risks.
+                We help you detect threats and respond to them, so your business stays resilient as risks evolve.
             </p>
 
             {/* Compliance frameworks */}

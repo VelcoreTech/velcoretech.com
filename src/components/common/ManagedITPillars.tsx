@@ -51,12 +51,12 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
         step: "01",
         shortTitle: "IT Helpdesk",
         fullTitle: "End-User Support & Help Desk Operations",
-        description: "Responsive, tiered support for your team with defined SLAs and escalation paths that keep productivity high and downtime low.",
+        description: "Responsive, tiered support for your team with clear escalation paths that keep productivity high and downtime low.",
         icon: HeadphonesIcon,
         compliance: ["HIPAA Security Rule", "ISO 27001"],
         details: {
           whatWeDo: [
-            "Multi-tier help desk with 24/7 ticket intake and priority-based routing",
+            "Help desk with priority-based ticket routing",
             "User onboarding/offboarding with account provisioning and hardware setup",
             "HIPAA-compliant access management with audit trail documentation",
             "Application troubleshooting and access management with role-based controls",
@@ -90,7 +90,7 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
         compliance: ["HIPAA Security Rule", "NIST 800-53", "ISO 27001"],
         details: {
           whatWeDo: [
-            "24/7 security monitoring with SIEM and SOC oversight",
+            "Security monitoring and alerting",
             "Endpoint detection and response (EDR) with automated threat containment",
             "NIST 800-53 control implementation and continuous monitoring",
             "Vulnerability scanning and prioritized remediation tracking",
@@ -119,7 +119,7 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
         step: "03",
         shortTitle: "Network & Monitoring",
         fullTitle: "Network Infrastructure & Proactive Monitoring",
-        description: "24/7 network monitoring, performance optimization, and rapid response to infrastructure issues before they impact users.",
+        description: "Network monitoring, performance optimization, and prompt attention to infrastructure issues.",
         icon: Network,
         compliance: ["HIPAA Security Rule", "NIST 800-53", "ISO 27001"],
         details: {
