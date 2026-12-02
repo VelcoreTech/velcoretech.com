@@ -27,13 +27,23 @@ const ORIGIN = new URL(locs[0]).origin;
 const norm = (p) => p.replace(/\/+$/, "") || "/";
 const canonicalFor = (p) => ORIGIN + (p === "/" ? "/" : p);
 
-const preview = spawn("npx", ["vite", "preview", "--port", String(PORT), "--strictPort"], { stdio: "ignore" });
-const stop = () => { try { preview.kill(); } catch { /* already gone */ } };
+// Own process group, so the whole tree (npx -> vite) is stopped on exit. If the
+// port is taken, --strictPort makes OUR preview exit, and we refuse to run rather
+// than silently crawl whatever else is listening there.
+let preview = null;
+let previewExited = false;
+function startPreview() {
+  preview = spawn("npx", ["vite", "preview", "--port", String(PORT), "--strictPort"], { stdio: "ignore", detached: true });
+  preview.on("exit", () => { previewExited = true; });
+}
+const stop = () => { try { if (preview) process.kill(-preview.pid, "SIGTERM"); } catch { /* already gone */ } };
 process.on("exit", stop);
+for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => process.exit(130));
 
 async function waitForServer() {
   for (let i = 0; i < 60; i++) {
-    try { if ((await fetch(LOCAL + "/")).ok) return; } catch { /* not up yet */ }
+    if (previewExited) throw new Error(`vite preview exited — is port ${PORT} already in use?`);
+    try { if ((await fetch(LOCAL + "/")).ok && !previewExited) return; } catch { /* not up yet */ }
     await new Promise((r) => setTimeout(r, 500));
   }
   throw new Error("vite preview did not start");
@@ -43,6 +53,10 @@ const failures = [];
 const fail = (path, msg) => failures.push(`${path}: ${msg}`);
 
 (async () => {
+  if (await fetch(LOCAL + "/").then(() => true, () => false)) {
+    throw new Error(`something is already serving ${LOCAL}; stop it first (refusing to check the wrong site)`);
+  }
+  startPreview();
   await waitForServer();
   const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || "/usr/bin/google-chrome", headless: true });
   const ctx = await browser.newContext();
