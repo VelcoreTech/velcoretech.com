@@ -564,7 +564,6 @@ ${notes || "N/A"}
                   "Logging visibility and alerting maturity assessment",
                   "Governance and documentation maturity evaluation",
                   "Cyber insurance control alignment readiness check",
-                  "Network, API, and web application penetration testing",
                   "Prioritized remediation roadmap with recommended operating model",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3">

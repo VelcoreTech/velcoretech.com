@@ -88,7 +88,6 @@ const plans: Plan[] = [
       { name: "Edge security (DNS/WAF/DDoS)", included: false, icon: Radar },
       { name: "Backup & recovery validation (restore testing)", included: false, icon: HardDrive },
       { name: "Governance & compliance readiness support", included: false, icon: Scale },
-      { name: "Penetration testing (network/web/API)", included: false, icon: Shield },
       { name: "Incident response planning + tabletop", included: false, icon: LifeBuoy },
     ],
   },
@@ -112,7 +111,6 @@ const plans: Plan[] = [
       { name: "Backup & recovery validation (restore testing)", included: false, icon: HardDrive },
       { name: "Compliance readiness support", included: false, icon: Scale },
       { name: "vCIO strategic advisory", included: false, icon: Presentation },
-      { name: "Penetration testing (network/web/API)", included: false, icon: Shield },
       { name: "Incident response planning + tabletop", included: false, icon: LifeBuoy },
     ],
     popular: true,
@@ -134,7 +132,6 @@ const plans: Plan[] = [
       { name: "Custom integrations / advanced workflows", included: true, icon: Wifi },
       { name: "Budget planning assistance", included: true, icon: Briefcase },
 
-      { name: "Penetration testing (network/web/API)", included: false, icon: Shield },
       { name: "Incident response planning + tabletop", included: false, icon: LifeBuoy },
     ],
   },
@@ -173,7 +170,7 @@ const compareRows: CompareRow[] = [
   // === SECURITY SERVICES - Add-on for Essential/Secure, included in Secure/Complete ===
   { id: "governance-compliance", label: "Governance & Compliance Readiness", icon: FileCheck2, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "check" }, href: "/services/audit-ready#governance-compliance" },
   { id: "edge-security", label: "Edge Security (DNS/WAF/DDoS)", icon: Globe, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/edge#edge-security" },
-  { id: "incident-readiness", label: "Incident Readiness & Response Planning", icon: ClipboardCheck, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#incident-readiness" },
+  { id: "incident-readiness", label: "Incident Readiness & Response Planning", icon: ClipboardCheck, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "addon" }, href: "/services/cybersecurity#incident-readiness" },
   { id: "email-security", label: "Email Threat Protection", icon: MailCheck, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#email-security" },
 
   // === CONSULTING & STRATEGY - Add-on for Essential/Secure, included in Complete ===
@@ -182,7 +179,6 @@ const compareRows: CompareRow[] = [
   { id: "budget-planning", label: "Budget & Capacity Planning", icon: Briefcase, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "check" }, href: "/services/consulting#budget-planning" },
 
   // === PROFESSIONAL SERVICES - Add-on for all plans ===
-  { id: "penetration-testing", label: "Penetration Testing (Networks/Web Apps/APIs)", icon: ShieldCheck, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "addon" }, href: "/services/cybersecurity#penetration-testing" },
   { id: "incident-response-project", label: "Incident Response Planning + Tabletop", icon: LifeBuoy, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "addon" }, href: "/services/cybersecurity#incident-readiness" },
 ];
 

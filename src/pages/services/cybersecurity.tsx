@@ -169,7 +169,7 @@ export default function Cybersecurity() {
         desc: "Fixed scope, timeline, and outcomes—delivered with governance and documentation.",
         icon: Wrench,
         bullets: [
-          "Fixed scope + timeline + defined outcomes (pen test, assessment, implementation)",
+          "Fixed scope + timeline + defined outcomes (assessment, implementation)",
           "Change control, validation, and structured handoff",
           "Documentation pack: findings, runbooks, and next steps",
         ],
@@ -177,7 +177,7 @@ export default function Cybersecurity() {
       },
       {
         title: "Contracting",
-        desc: "Annual or monthly agreements for ongoing security operations: monitoring and improvement on an agreed cadence.",
+        desc: "Annual or monthly agreements for ongoing security work: monitoring and improvement on an agreed cadence.",
         icon: RefreshCcw,
         bullets: [
           "Operating cadence + standards + continuous improvement",
@@ -191,7 +191,7 @@ export default function Cybersecurity() {
         desc: "Fastest path to clarity: baseline, prioritize, and produce an executable plan.",
         icon: ShieldCheck,
         bullets: [
-          "Vulnerability / penetration / posture baseline",
+          "Vulnerability and posture baseline",
           "Prioritized remediation plan mapped to business risk",
           "Recommended engagement model",
         ],
@@ -216,11 +216,11 @@ export default function Cybersecurity() {
         <title>Cybersecurity | Velcore Tech</title>
         <meta
           name="description"
-          content="Enterprise-grade cybersecurity services: vulnerability assessment, penetration testing, EDR, M365 assessments, and security awareness training."
+          content="Enterprise-grade cybersecurity services: vulnerability assessment, EDR, M365 assessments, and security awareness training."
         />
         <link rel="canonical" href={CANONICAL} />
         <meta property="og:title" content="Cybersecurity | Velcore Tech" />
-        <meta property="og:description" content="Security services: monitoring and alerting, testing, and compliance expertise." />
+        <meta property="og:description" content="Security services: monitoring and alerting, vulnerability management, and compliance expertise." />
         <meta property="og:url" content={CANONICAL} />
         <meta property="og:image" content={OG_IMAGE} />
         <meta name="twitter:card" content="summary_large_image" />
@@ -301,7 +301,6 @@ export default function Cybersecurity() {
       {/* Deep-link anchors for fragments referenced from Pricing/Industries */}
       <div id="email-security" className="scroll-mt-24" aria-hidden="true" />
       <div id="incident-readiness" className="scroll-mt-24" aria-hidden="true" />
-      <div id="penetration-testing" className="scroll-mt-24" aria-hidden="true" />
 
       {/* PILLARS - Using the new CybersecurityPillars component */}
       <CybersecurityPillars showHeader={true} />

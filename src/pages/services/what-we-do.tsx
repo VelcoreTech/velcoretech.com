@@ -63,7 +63,6 @@ type ServiceId =
   | "governance-compliance"
   | "edge-security"
   | "incident-readiness"
-  | "penetration-testing"
   | "ai-development";
 
 type Service = {
@@ -169,7 +168,6 @@ const SERVICE_PILLAR_ROUTE: Partial<Record<ServiceId, string>> = {
   "governance-compliance": "/services/audit-ready#governance-compliance",
   "edge-security": "/services/edge#edge-security",
   "incident-readiness": "/services/cybersecurity#incident-readiness",
-  "penetration-testing": "/services/cybersecurity#penetration-testing",
   "ai-development": "/services/ai-development",
 };
 
@@ -348,28 +346,6 @@ const services: Service[] = [
       "Simple, executable playbooks designed for real incidents",
       "Reduced time-to-contain and time-to-restore",
       "Executive-grade structure with ownership and accountability",
-    ],
-  },
-  {
-    id: "penetration-testing",
-    icon: ShieldCheck,
-    title: "Penetration Testing (Networks, Web Apps, APIs)",
-    subtitle:
-      "Controlled security testing with clear findings, prioritized remediation guidance, and optional retesting.",
-    bestFor:
-      "Organizations that require validation for risk management, audits, launches, or third-party assurance.",
-    whatYouGet: [
-      "Scoping and rules of engagement",
-      "Network penetration testing (internal/external as applicable)",
-      "Web application testing (OWASP-aligned)",
-      "API security testing (auth, access control, input validation)",
-      "Findings report with severity, context, and remediation guidance",
-      "Optional retest to validate remediation and closure",
-    ],
-    howWeOperate: [
-      "Authorized, scoped, and safe testing only",
-      "Findings tailored to your environment and threat profile",
-      "Prioritized remediation based on impact and exploitability",
     ],
   },
   {
@@ -594,11 +570,11 @@ export default function Services() {
     const managedIT = services.find(s => s.id === "Managed-IT");
     // Then Cybersecurity services
     const cybersecurityServices = services.filter(s => 
-      ["incident-readiness", "penetration-testing", "edge-security"].includes(s.id)
+      ["incident-readiness", "edge-security"].includes(s.id)
     );
     // Then Consulting services (everything else)
     const consultingServices = services.filter(s => 
-      !["Managed-IT", "incident-readiness", "penetration-testing", "edge-security"].includes(s.id)
+      !["Managed-IT", "incident-readiness", "edge-security"].includes(s.id)
     );
 
     return [

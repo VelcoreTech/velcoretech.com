@@ -63,7 +63,6 @@ const challenges = [
   "Network & Firewall",
   "Backup & Recovery",
   "Edge Security (DNS / Cloudflare)",
-  "Penetration Testing (Network/Web/API)",
   "Other",
 ];
 

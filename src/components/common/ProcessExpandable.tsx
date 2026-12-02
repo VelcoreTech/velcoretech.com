@@ -116,7 +116,7 @@ export function ProcessExpandable({ steps, showHeader = true, className = "" }: 
           "Annual tabletop exercises and readiness testing",
         ],
         outcomes: [
-          "Predictable security operations with measurable KPIs",
+          "Documented security practices with regular reporting",
           "Reduced mean-time-to-detect and mean-time-to-respond",
           "Audit-ready evidence and compliance documentation",
         ],

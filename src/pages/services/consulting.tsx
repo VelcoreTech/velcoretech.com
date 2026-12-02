@@ -136,12 +136,12 @@ export default function ManagementConsulting() {
       },
       {
         title: "Technology Due Diligence",
-        desc: "Pre-deal technology assessments for acquirers, with integration partners brought in for execution.",
+        desc: "Pre-deal technology assessments for acquirers, with specialist contractors brought in for execution.",
         items: [
           "Pre-deal technology and security posture assessment",
           "Risk and remediation backlog with cost ranges",
           "Integration planning at the architecture level",
-          "Coordination with specialized integration partners for execution",
+          "Coordination with specialist contractors for execution",
         ],
         icon: GitMerge,
       },

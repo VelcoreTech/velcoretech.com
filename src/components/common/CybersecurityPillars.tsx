@@ -89,40 +89,6 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
       },
       {
         step: "02",
-        shortTitle: "Penetration Testing",
-        fullTitle: "Pentest Web Applications, API's & Networks",
-        description: "Authorized, rules-driven ethical hacking to identify exploitable vulnerabilities before attackers do.",
-        icon: Bug,
-        compliance: ["HIPAA", "NIST 800-53", "ISO 27001", "PCI DSS"],
-        details: {
-          whatWeDo: [
-            "Comprehensive web application testing (OWASP Top 10, business logic flaws)",
-            "API security testing (REST, GraphQL, SOAP) with authentication bypass attempts",
-            "Network infrastructure testing (internal/external, wireless, cloud)",
-            "Social engineering simulations (phishing, vishing, physical)",
-            "Mobile application security testing (iOS, Android)",
-            "Detailed reporting with proof-of-concept and remediation guidance",
-          ],
-          outcomes: [
-            "Real-world validation of security controls and detection capabilities",
-            "Critical vulnerabilities identified before they can be exploited",
-            "Compliance with regulatory requirements for annual penetration testing",
-            "Actionable roadmap for security improvements",
-          ],
-          deliverables: [
-            "Comprehensive penetration test report with executive summary",
-            "Proof-of-concept demonstrations for verified findings",
-            "Remediation guidance with prioritized recommendations",
-            "Retest validation after fixes are implemented",
-          ],
-          ctaPrimaryTo: "/assessment",
-          ctaPrimaryLabel: "Schedule Pentest",
-          ctaSecondaryTo: "/contact",
-          ctaSecondaryLabel: "Discuss Scope",
-        },
-      },
-      {
-        step: "03",
         shortTitle: "Endpoint Detection",
         fullTitle: "Advanced Endpoint Detection & Response",
         description: "EDR on managed endpoints that monitors process behavior, alerts on suspicious activity, and can isolate a device for investigation.",
@@ -135,7 +101,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
             "Automated threat containment and isolation capabilities",
           ],
           outcomes: [
-            "Rapid detection and response to endpoint threats",
+            "Detection and automated containment of endpoint threats",
             "Visibility into endpoint activity",
           ],
           deliverables: [
@@ -149,7 +115,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
         },
       },
       {
-        step: "04",
+        step: "03",
         shortTitle: "MS-365 Assessments",
         fullTitle: "Comprehensive Microsoft 365 Security Assessment",
         description: "Deep-dive security evaluation of your Microsoft 365 tenant to identify misconfigurations and security gaps.",
@@ -183,7 +149,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
         },
       },
       {
-        step: "05",
+        step: "04",
         shortTitle: "Security Awareness",
         fullTitle: "Employee Security Awareness & Training Program",
         description: "Comprehensive security awareness training to transform your employees from security risk into your first line of defense.",
@@ -256,7 +222,7 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
               <span className="none">For Modern Threats</span>
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-                End-to-end security delivered through five specialized pillars: vulnerability management, penetration testing, 
+                End-to-end security delivered through four specialized pillars: vulnerability management, 
   EDR, M365 assessments, and security awareness. Compliant with HIPAA, NIST, and ISO by design.
             </p>
           </div>

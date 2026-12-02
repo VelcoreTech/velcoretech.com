@@ -83,8 +83,8 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
       },
       {
         step: "02",
-        shortTitle: "MSSP IT",
-        fullTitle: "Managed Security Services & Threat Protection",
+        shortTitle: "Security Controls",
+        fullTitle: "Managed Security Controls & Compliance",
         description: "Security monitoring, alerting, and response tooling—protecting your business from evolving cyber threats.",
         icon: Shield,
         compliance: ["HIPAA Security Rule", "NIST 800-53", "ISO 27001"],
@@ -98,10 +98,10 @@ export function ManagedITPillars({ showHeader = true, className = "" }: ManagedI
             "Incident response planning and tabletop exercise facilitation",
           ],
           outcomes: [
-            "Alerting from tuned detection rules, with containment support when an incident is confirmed",
-            "NIST 800-53 and HIPAA-compliant security posture",
+            "EDR alerting with automated containment",
+            "Security posture aligned to NIST 800-53 and HIPAA requirements",
             "Reduced attack surface with continuous vulnerability management",
-            "Audit-ready evidence for ISO 27001 certification and renewal",
+            "Evidence collection to support ISO 27001 certification and renewal",
           ],
           deliverables: [
             "Monthly security posture report with compliance scorecard",
