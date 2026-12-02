@@ -228,8 +228,8 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
           </div>
         )}
 
-        {/* Cards Grid - rows of 3 */}
-        <div className="grid md:grid-cols-3 gap-6 mt-12">
+        {/* Cards Grid - rows of 2 */}
+        <div className="grid md:grid-cols-2 gap-6 mt-12">
           {/* Map through all pillars */}
           {pillars.map((pillar, idx) => {
             const isActive = activeIdx === idx;
@@ -335,15 +335,15 @@ export function CybersecurityPillars({ showHeader = true, className = "" }: Cybe
                 </AnimatePresence>
 
                 {/* Desktop expanded content: after the last card of the active card's row */}
-                {(idx % 3 === 2 || idx === pillars.length - 1) && activeIdx !== null && Math.floor(activeIdx / 3) === Math.floor(idx / 3) && activeContent && (
+                {(idx % 2 === 1 || idx === pillars.length - 1) && activeIdx !== null && Math.floor(activeIdx / 2) === Math.floor(idx / 2) && activeContent && (
                   <AnimatePresence initial={false}>
                     <motion.div
-                      key={`row${Math.floor(idx / 3)}-expanded`}
+                      key={`row${Math.floor(idx / 2)}-expanded`}
                       initial={{ opacity: 0, height: 0 }}
                       animate={{ opacity: 1, height: "auto" }}
                       exit={{ opacity: 0, height: 0 }}
                       transition={{ duration: 0.25 }}
-                      className="hidden md:block col-span-3 overflow-hidden"
+                      className="hidden md:block col-span-2 overflow-hidden"
                     >
                       <div className="mt-2 mb-4">
                         <DesktopExpandedContent

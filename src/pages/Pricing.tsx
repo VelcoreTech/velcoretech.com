@@ -170,7 +170,7 @@ const compareRows: CompareRow[] = [
   // === SECURITY SERVICES - Add-on for Essential/Secure, included in Secure/Complete ===
   { id: "governance-compliance", label: "Governance & Compliance Readiness", icon: FileCheck2, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "check" }, href: "/services/audit-ready#governance-compliance" },
   { id: "edge-security", label: "Edge Security (DNS/WAF/DDoS)", icon: Globe, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/edge#edge-security" },
-  { id: "incident-readiness", label: "Incident Readiness & Response Planning", icon: ClipboardCheck, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "addon" }, href: "/services/cybersecurity#incident-readiness" },
+  { id: "incident-readiness", label: "Incident Readiness & Response Planning (incl. tabletop)", icon: ClipboardCheck, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "addon" }, href: "/services/cybersecurity#incident-readiness" },
   { id: "email-security", label: "Email Threat Protection", icon: MailCheck, essential: { type: "addon" }, secure: { type: "check" }, complete: { type: "check" }, href: "/services/cybersecurity#email-security" },
 
   // === CONSULTING & STRATEGY - Add-on for Essential/Secure, included in Complete ===
@@ -179,7 +179,6 @@ const compareRows: CompareRow[] = [
   { id: "budget-planning", label: "Budget & Capacity Planning", icon: Briefcase, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "check" }, href: "/services/consulting#budget-planning" },
 
   // === PROFESSIONAL SERVICES - Add-on for all plans ===
-  { id: "incident-response-project", label: "Incident Response Planning + Tabletop", icon: LifeBuoy, essential: { type: "addon" }, secure: { type: "addon" }, complete: { type: "addon" }, href: "/services/cybersecurity#incident-readiness" },
 ];
 
 function CompareCell({ value }: { value: CompareValue }) {
