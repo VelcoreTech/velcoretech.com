@@ -171,7 +171,8 @@ if [[ "$DO_SMOKE" -eq 1 ]]; then
   step "Smoke checks (remote)"
   ssh -p "${SSH_PORT}" "${SSH_USER}@${SSH_HOST}" \
     "set -e;
-     echo '[services]'; systemctl is-active nginx; systemctl is-active velcore-api;
+     echo '[services]'; systemctl is-active nginx;
+     echo '[velcore-api container]'; test \"\$(docker inspect -f '{{.State.Health.Status}}' velcore-api)\" = healthy; echo healthy;
      echo '[api local]'; curl -fsS http://127.0.0.1:8088/api/health; echo;
      echo '[api public]'; curl -fsS https://${DOMAIN}/api/health; echo;
      echo '[build marker]'; cat /var/www/velcoretech/current/dist/build.txt; echo;
