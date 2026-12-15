@@ -71,7 +71,8 @@ smoke:
 	@echo "Target: $(SSH_USER)@$(SSH_HOST):$(SSH_PORT)"
 	@ssh -p $(SSH_PORT) $(SSH_USER)@$(SSH_HOST) \
 	"set -e; \
-	echo '[services]'; systemctl is-active nginx; systemctl is-active velcore-api; \
+	echo '[services]'; systemctl is-active nginx; \
+	echo '[velcore-api container]'; test \"\$$(docker inspect -f '{{.State.Health.Status}}' velcore-api)\" = healthy; echo healthy; \
 	echo '[api local]'; curl -fsS http://127.0.0.1:8088/api/health; echo; \
 	echo '[api public]'; curl -fsS https://$(DOMAIN)/api/health; echo; \
 	echo '[nginx test]'; sudo -n nginx -t >/dev/null && echo 'nginx config ok'; \
